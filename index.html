@@ -1,0 +1,1653 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>제주 지질 답사 현장 가이드 | 제주세계지질공원 4박 5일</title>
+<meta name="description" content="제주세계지질공원 4박 5일 자연탐사 현장 가이드. 수월봉·성산일출봉·송악산·비양도 등 13개 지점의 지질 해설, 진로 연계 기관 방문, 실시간 날씨." />
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        basalt: { DEFAULT:'#334155', dark:'#1E293B' },
+        lava:   { DEFAULT:'#C2410C', dark:'#9A3412', light:'#EA580C' },
+        tuff:   { DEFAULT:'#B45309', soft:'#FEF3C7' },
+        sea:    { DEFAULT:'#0E7490', dark:'#155E75', soft:'#CFFAFE' },
+        night:  { DEFAULT:'#0B1220', mid:'#16203A' },
+        ink:    '#1F2937',
+        subtle: '#6B7280'
+      },
+      fontFamily: { sans: ['Pretendard','sans-serif'] }
+    }
+  }
+}
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-family:'Pretendard', sans-serif; }
+  .card-body { display:grid; grid-template-rows:0fr; transition:grid-template-rows .3s ease; }
+  .card.open .card-body { grid-template-rows:1fr; }
+  .card-body > .inner { overflow:hidden; }
+  .card.open .chev { transform:rotate(180deg); }
+  .chev { transition:transform .25s ease; }
+  .deep { display:none; }
+  body.level-deep .deep { display:block; }
+  .deep-box { border-left:3px solid #0E7490; background:#ECFEFF; }
+  .ph { cursor:zoom-in; }
+  #lb { position:fixed; inset:0; background:rgba(8,12,20,.94); display:none; z-index:80;
+        align-items:center; justify-content:center; flex-direction:column; padding:16px; }
+  #lb.on { display:flex; }
+  #lb img { max-width:100%; max-height:72vh; border-radius:.5rem; }
+  .tl { position:relative; padding-left:22px; }
+  .tl::before { content:''; position:absolute; left:6px; top:6px; bottom:6px; width:2px;
+                background:linear-gradient(#67E8F9,#0E7490); border-radius:2px; }
+  .tl-dot { position:absolute; left:-22px; top:6px; width:14px; height:14px; border-radius:9999px;
+            background:#fff; border:3px solid #0E7490; }
+  .chip.active { background:#0E7490; color:#fff; border-color:#0E7490; }
+  .daychip.active, .wxchip.active { background:#0B1220; color:#fff; border-color:#0B1220; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } .card-body, .chev { transition:none; } }
+  @media print { .noprint { display:none !important; } .card-body { grid-template-rows:1fr !important; } }
+</style>
+</head>
+
+<body class="bg-cyan-50/40 text-ink antialiased">
+
+<header class="bg-gradient-to-b from-night to-night-mid text-white">
+  <div class="max-w-4xl mx-auto px-5 pt-12 pb-10">
+    <p class="text-cyan-300 font-semibold text-xs sm:text-sm tracking-widest mb-3">JEJU UNESCO GLOBAL GEOPARK · 4박 5일 · 지질 &amp; 진로 현장 가이드</p>
+    <h1 class="text-3xl sm:text-4xl font-extrabold leading-snug">제주 지질 답사 현장 가이드</h1>
+    <p class="mt-1 text-lg text-cyan-200 font-semibold">수월봉 · 성산일출봉 · 송악산 · 비양도 · 서귀포층</p>
+    <p class="mt-5 text-slate-300 leading-relaxed text-[15px]">
+      제주는 <span class="text-white font-semibold">한 섬 안에서 화산의 거의 모든 얼굴을 볼 수 있는</span> 드문 곳입니다.
+      180만 년 전 얕은 바다에 쌓인 조개껍데기 지층부터,
+      세계 화산학 교과서에 실린 화쇄난류 노두,
+      마그마가 지하 수십 km에서 통째로 끌고 올라온 맨틀 조각,
+      그리고 사람이 살던 시절에 터진 <span class="text-white font-semibold">3,700년 전 화산</span>까지.
+      게다가 그 지층 구조가 오늘 제주 사람들이 마시는 물을 결정합니다.
+    </p>
+    <div class="mt-7 grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
+      <div class="bg-white/10 rounded-xl py-3"><p class="text-2xl font-extrabold text-cyan-300">13</p><p class="text-[11px] text-slate-300 mt-0.5">답사 지점</p></div>
+      <div class="bg-white/10 rounded-xl py-3"><p class="text-2xl font-extrabold text-cyan-300">180만년</p><p class="text-[11px] text-slate-300 mt-0.5">화산활동 시작</p></div>
+      <div class="bg-white/10 rounded-xl py-3"><p class="text-2xl font-extrabold text-cyan-300">3,700년</p><p class="text-[11px] text-slate-300 mt-0.5">가장 젊은 분화(송악산)</p></div>
+      <div class="bg-white/10 rounded-xl py-3"><p class="text-2xl font-extrabold text-cyan-300">20+</p><p class="text-[11px] text-slate-300 mt-0.5">참고 자료 링크</p></div>
+    </div>
+  </div>
+</header>
+
+<div class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-cyan-100 noprint">
+  <div class="max-w-4xl mx-auto px-5 py-2.5 flex items-center gap-3 flex-wrap">
+    <span class="text-xs font-bold text-subtle shrink-0">해설 수준</span>
+    <div class="flex rounded-full bg-cyan-100 p-1 text-xs font-bold">
+      <button id="lvBasic" class="px-3.5 py-1.5 rounded-full bg-white text-sea shadow-sm">중학생</button>
+      <button id="lvDeep"  class="px-3.5 py-1.5 rounded-full text-cyan-800/70">교사 심화</button>
+    </div>
+    <nav class="ml-auto hidden sm:flex gap-3 text-xs font-semibold text-subtle">
+      <a href="#overview" class="hover:text-sea">지질 개관</a>
+      <a href="#sites" class="hover:text-sea">답사지</a>
+      <a href="#log" class="hover:text-sea">일정</a>
+      <a href="#refs" class="hover:text-sea">참고 자료</a>
+      <a href="#ops" class="hover:text-sea">운영 체크</a>
+      <a href="#weather" class="hover:text-sea">날씨</a>
+    </nav>
+  </div>
+</div>
+
+<main class="max-w-4xl mx-auto px-5 pb-24">
+
+<!-- ===================== 지질 개관 ===================== -->
+<section id="overview" class="pt-12">
+  <h2 class="text-2xl font-extrabold">먼저 큰 그림 — 제주는 어떻게 만들어졌나</h2>
+  <p class="mt-3 text-subtle leading-relaxed text-[15px]">
+    제주는 한 번의 큰 분화로 만들어진 섬이 아닙니다.
+    <b class="text-ink">얕은 바다에 퇴적층이 쌓이고 → 그 위로 용암이 반복해 흘러 넓은 대지를 만들고 → 한라산이 솟고 → 마지막으로 368개의 오름이 하나씩 터진</b>
+    네 단계의 누적입니다. 답사에서 보는 지점들은 이 네 단계에 각각 배치되어 있습니다.
+    &ldquo;오늘 본 이 노두는 어느 단계인가?&rdquo;를 매번 묻는 것이 이 코스를 꿰는 축입니다.
+  </p>
+
+  <figure class="mt-6 bg-white rounded-2xl shadow-sm p-4 sm:p-5">
+    <svg viewBox="0 0 720 330" class="w-full h-auto" role="img" aria-label="제주도 형성 4단계 단면 모식도">
+      <rect width="720" height="330" fill="#F8FAFC"/>
+      <!-- 기반암 -->
+      <rect x="20" y="250" width="680" height="50" fill="#94A3B8"/>
+      <text x="300" y="280" font-size="12" font-weight="700" fill="#F8FAFC">화강암·응회암 기반암 (백악기~고제3기)</text>
+      <!-- 서귀포층 -->
+      <path d="M20 250 L700 250 L700 214 Q360 200 20 214 Z" fill="#FDE68A"/>
+      <text x="40" y="238" font-size="12" font-weight="800" fill="#92400E">① 서귀포층 — 얕은 바다 퇴적층 (약 180만~40만 년 전)</text>
+      <text x="40" y="252" font-size="10" fill="#B45309" opacity="0">.</text>
+      <!-- 용암대지 -->
+      <path d="M20 214 Q360 200 700 214 L700 150 Q360 120 20 165 Z" fill="#475569"/>
+      <path d="M20 190 Q360 172 700 186" stroke="#94A3B8" stroke-width="1.2" fill="none"/>
+      <path d="M20 172 Q360 152 700 166" stroke="#94A3B8" stroke-width="1.2" fill="none"/>
+      <text x="40" y="205" font-size="12" font-weight="800" fill="#E2E8F0">② 용암대지 — 현무암질 용암류의 반복 누적</text>
+      <!-- 한라산 -->
+      <path d="M250 150 Q360 40 470 150 Z" fill="#334155"/>
+      <path d="M330 84 Q360 70 390 84 Q375 96 345 96 Z" fill="#0E7490"/>
+      <text x="316" y="66" font-size="11.5" font-weight="800" fill="#1E293B">③ 한라산·백록담</text>
+      <text x="330" y="52" font-size="10" fill="#475569">분화구 약 1.6만 년 전</text>
+      <!-- 오름 -->
+      <g fill="#B45309">
+        <path d="M120 165 q26 -34 52 0 Z"/>
+        <path d="M540 156 q24 -32 48 0 Z"/>
+        <path d="M626 160 q22 -30 44 0 Z"/>
+      </g>
+      <text x="96" y="180" font-size="11" font-weight="700" fill="#7C2D12">④ 오름(단성화산) 368개</text>
+      <text x="540" y="176" font-size="10" fill="#7C2D12">각각 수주~수년의 짧은 분출</text>
+      <!-- 바다 -->
+      <path d="M0 214 L20 214 L20 300 L0 300 Z" fill="#0E7490"/>
+      <path d="M700 214 L720 214 L720 300 L700 300 Z" fill="#0E7490"/>
+      <!-- 지하수 -->
+      <path d="M60 226 Q360 214 660 226" stroke="#38BDF8" stroke-width="3" fill="none" stroke-dasharray="6 4"/>
+      <text x="300" y="316" font-size="11.5" font-weight="700" fill="#0369A1">파란 점선 = 기저지하수면 · 서귀포층이 아래로 새는 것을 막는 바닥 역할</text>
+    </svg>
+    <figcaption class="mt-3 text-xs text-subtle leading-relaxed">
+      그림 1. 제주도 형성 4단계 단면 모식도(교육용 단순화, 수직 과장).
+      핵심은 <b>①서귀포층이 물을 잘 통과시키지 않는 바닥</b>이라는 점입니다.
+      위쪽 현무암은 틈이 많아 빗물이 그대로 스며들고, 그 물이 서귀포층 위에 고여 <b>기저지하수</b>를 이룹니다.
+      제주에 하천이 거의 없는 것도, 삼다수가 나오는 것도 전부 이 구조 때문입니다.
+    </figcaption>
+  </figure>
+
+  <div class="mt-6 bg-white rounded-2xl shadow-sm p-5">
+    <h3 class="font-extrabold text-lg">이번 답사가 훑는 시간표</h3>
+    <div class="mt-4 tl space-y-5">
+      <div class="relative"><span class="tl-dot"></span>
+        <p class="font-bold text-sm">약 180만~40만 년 전 · 서귀포층</p>
+        <p class="text-sm text-subtle mt-1">수심 얕은 바다에 모래·조개껍데기가 쌓임. <b>패류·산호·완족류 화석</b>이 들어 있고, 오늘날 제주 지하수의 바닥을 이룹니다. → 답사 08</p></div>
+      <div class="relative"><span class="tl-dot"></span>
+        <p class="font-bold text-sm">약 90만~10만 년 전 · 용암대지와 큰 오름</p>
+        <p class="text-sm text-subtle mt-1">현무암질 용암이 반복해 흘러 섬의 뼈대를 만듦. 군산오름 <b>약 91.7만 년</b>, 산방산 <b>약 78.5만 년</b>. 용암동굴도 이 시기(약 10만~30만 년 전)에 형성. → 답사 03, 09, 12</p></div>
+      <div class="relative"><span class="tl-dot"></span>
+        <p class="font-bold text-sm">약 1.7만~1.6만 년 전 · 수월봉과 백록담</p>
+        <p class="text-sm text-subtle mt-1">수월봉 <b>약 1.7만 년</b>, 백록담 분화구 <b>약 1.6만 년</b>. 빙하기라 해수면이 지금보다 100m 이상 낮았고, 제주는 대륙과 이어져 있었습니다. → 답사 05</p></div>
+      <div class="relative"><span class="tl-dot"></span>
+        <p class="font-bold text-sm">약 6,000년 전 · 성산일출봉</p>
+        <p class="text-sm text-subtle mt-1">해수면이 오늘 수준으로 올라온 뒤 <b>얕은 바다에서 분출</b>. 사람이 이미 제주에 살던 시기입니다. → 답사 11</p></div>
+      <div class="relative"><span class="tl-dot"></span>
+        <p class="font-bold text-sm">약 3,700년 전 · 송악산</p>
+        <p class="text-sm text-subtle mt-1">현재까지 확인된 <b>가장 젊은 대형 분화</b>. 인근 하모리층에서 <b>선사시대 사람 발자국</b>이 발견되었습니다. → 답사 13</p></div>
+      <div class="relative"><span class="tl-dot"></span>
+        <p class="font-bold text-sm">1002년 · 1007년 · 역사 기록 속의 분화</p>
+        <p class="text-sm text-subtle mt-1"><i>고려사</i>에 탐라의 화산 분출 기록이 남아 있습니다. <b>어느 화산인지는 아직 확정되지 않았습니다.</b> 이 미해결 문제가 답사 13의 핵심 발문입니다.</p></div>
+    </div>
+  </div>
+
+  <div class="deep mt-5 deep-box rounded-xl p-5">
+    <p class="font-extrabold text-sea-dark text-sm">교사 심화 · 이 코스의 교육과정 연결점</p>
+    <ul class="mt-2.5 space-y-1.5 text-sm text-slate-700 leading-relaxed">
+      <li>· <b>화성암과 화산</b>(중1 지권): 같은 현무암질 마그마가 <b>물을 만나느냐 아니냐</b>로 완전히 다른 지형을 만듭니다. 김녕(용암) ↔ 수월봉(수성화산)을 나란히 보는 것이 이 단원의 결정적 경험입니다.</li>
+      <li>· <b>퇴적 구조와 화석</b>(중1): 서귀포층에서 연흔·사층리·점이층리로 지층 상하를 판단하는 활동은 교과서 그림이 아니라 <b>실물</b>로 할 수 있습니다.</li>
+      <li>· <b>지구 내부</b>(중2/통합): 송악산 주차장의 <b>맨틀 포획암</b>은 학생이 &ldquo;맨틀을 손으로 만져본&rdquo; 유일한 기회가 될 수 있습니다.</li>
+      <li>· <b>물의 순환과 자원</b>: 제주 지하수 모델은 &lsquo;지질 구조가 곧 생활 자원&rsquo;임을 보여주는 국내 최고 사례입니다.</li>
+      <li>· <b>생태계와 적응</b>: 김녕·비양도 조간대는 <b>방형구 조사</b>가 가능한 실습장입니다.</li>
+      <li>· <b>진로</b>: 국가태풍센터와 아쿠아플라넷은 &lsquo;지구과학·생명과학을 직업으로 삼은 사람&rsquo;을 직접 만나는 자리입니다. 지질 답사와 진로 탐색이 한 코스에 들어간 것이 이 프로그램의 강점입니다.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== 경로 지도 ===================== -->
+<section class="pt-12">
+  <h2 class="text-2xl font-extrabold">답사 경로</h2>
+  <figure class="mt-5 bg-white rounded-2xl shadow-sm p-4 sm:p-5">
+    <svg viewBox="0 0 720 340" class="w-full h-auto" role="img" aria-label="제주도 답사 지점 위치도">
+      <rect width="720" height="340" fill="#ECFEFF"/>
+      <path d="M55 200 C90 150 160 120 250 105 C340 92 450 88 545 100 C620 110 675 140 680 175
+               C683 215 630 250 545 262 C450 275 330 278 235 268 C150 258 70 235 55 200 Z"
+            fill="#E7E5D8" stroke="#A8A29E" stroke-width="1.6"/>
+      <!-- 한라산 -->
+      <g>
+        <circle cx="348" cy="189" r="30" fill="#D6D3D1" opacity=".8"/>
+        <circle cx="348" cy="189" r="18" fill="#C7C2BA"/>
+        <circle cx="348" cy="189" r="6" fill="#0E7490"/>
+        <text x="330" y="232" font-size="11" font-weight="800" fill="#57534E">한라산</text>
+      </g>
+      <text x="24" y="318" font-size="11" font-weight="700" fill="#0E7490">제주해협 · 남해</text>
+      <g transform="translate(660,300)">
+        <path d="M0 -22 L6 7 L0 1 L-6 7 Z" fill="#1F2937"/>
+        <text x="-4" y="22" font-size="10" font-weight="800" fill="#1F2937">N</text>
+      </g>
+
+      <!-- 지점 마커 -->
+      <g font-size="11" font-weight="800" fill="#fff" text-anchor="middle">
+        <circle cx="481" cy="146" r="13" fill="#0E7490"/><text x="481" y="150">1</text>
+        <circle cx="438" cy="163" r="13" fill="#0E7490"/><text x="438" y="167">2</text>
+        <circle cx="140" cy="173" r="13" fill="#C2410C"/><text x="140" y="177">3</text>
+        <circle cx="122" cy="150" r="13" fill="#C2410C"/><text x="122" y="154">4</text>
+        <circle cx="88"  cy="227" r="13" fill="#B45309"/><text x="88"  y="231">5</text>
+        <circle cx="459" cy="228" r="13" fill="#7C3AED"/><text x="459" y="232">6</text>
+        <circle cx="400" cy="245" r="13" fill="#16A34A"/><text x="400" y="249">7</text>
+        <circle cx="352" cy="256" r="13" fill="#D97706"/><text x="352" y="260">8</text>
+        <circle cx="268" cy="252" r="13" fill="#0E7490"/><text x="268" y="256">9</text>
+        <circle cx="620" cy="163" r="13" fill="#7C3AED"/><text x="620" y="167">10</text>
+        <circle cx="640" cy="132" r="13" fill="#B45309"/><text x="640" y="136">11</text>
+        <circle cx="502" cy="104" r="13" fill="#C2410C"/><text x="502" y="108">12</text>
+        <circle cx="175" cy="264" r="13" fill="#B45309"/><text x="175" y="268">13</text>
+      </g>
+      <!-- 범례 -->
+      <g font-size="10" font-weight="700">
+        <circle cx="40" cy="30" r="6" fill="#B45309"/><text x="52" y="34" fill="#7C2D12">수성화산</text>
+        <circle cx="130" cy="30" r="6" fill="#C2410C"/><text x="142" y="34" fill="#7C2D12">용암지형</text>
+        <circle cx="220" cy="30" r="6" fill="#D97706"/><text x="232" y="34" fill="#7C2D12">퇴적·화석</text>
+        <circle cx="316" cy="30" r="6" fill="#0E7490"/><text x="328" y="34" fill="#155E75">지하수·문화</text>
+        <circle cx="424" cy="30" r="6" fill="#16A34A"/><text x="436" y="34" fill="#166534">생태·체험</text>
+        <circle cx="516" cy="30" r="6" fill="#7C3AED"/><text x="528" y="34" fill="#5B21B6">진로 기관</text>
+      </g>
+    </svg>
+    <figcaption class="mt-3 text-xs text-subtle leading-relaxed">
+      그림 2. 답사 지점 위치도(직접 작도, 정밀 지도 아님). 번호는 아래 표와 대응합니다.
+      숙소를 서귀포에 두고 <b>서쪽(3~5, 13) → 동쪽(11, 12)</b>으로 날마다 방향을 바꾸는 구성이라, 이동 시간이 길어집니다.
+    </figcaption>
+  </figure>
+
+  <div class="mt-4 grid sm:grid-cols-2 gap-2">
+    <div class="bg-white rounded-xl p-3 text-sm"><b class="text-sea">1</b> 제주돌문화공원 <span class="text-subtle text-xs">· 1일차(1/13)</span></div>
+    <div class="bg-white rounded-xl p-3 text-sm"><b class="text-sea">2</b> 사려니숲길 <span class="text-subtle text-xs">· 1일차(1/13)</span></div>
+    <div class="bg-white rounded-xl p-3 text-sm"><b class="text-lava">3</b> 한림공원 협재굴·쌍용굴 <span class="text-subtle text-xs">· 2일차(1/14)</span></div>
+    <div class="bg-white rounded-xl p-3 text-sm"><b class="text-lava">4</b> 비양도 <span class="text-subtle text-xs">· 2일차(1/14)</span></div>
+    <div class="bg-white rounded-xl p-3 text-sm"><b class="text-tuff">5</b> 수월봉 <span class="text-subtle text-xs">· 2일차(1/14)</span></div>
+    <div class="bg-white rounded-xl p-3 text-sm"><b class="text-violet-600">6</b> 국가태풍센터 <span class="text-subtle text-xs">· 3일차(1/15)</span></div>
+    <div class="bg-white rounded-xl p-3 text-sm"><b class="text-green-600">7</b> 감귤 체험농장 <span class="text-subtle text-xs">· 3일차(1/15)</span></div>
+    <div class="bg-white rounded-xl p-3 text-sm"><b class="text-amber-600">8</b> 서귀포층 패류화석층 <span class="text-subtle text-xs">· 3일차(1/15)</span></div>
+    <div class="bg-white rounded-xl p-3 text-sm"><b class="text-sea">9</b> 천제연폭포 · 대포주상절리대 <span class="text-subtle text-xs">· 3일차(1/15)</span></div>
+    <div class="bg-white rounded-xl p-3 text-sm"><b class="text-violet-600">10</b> 아쿠아플라넷 제주 <span class="text-subtle text-xs">· 4일차(1/16)</span></div>
+    <div class="bg-white rounded-xl p-3 text-sm"><b class="text-tuff">11</b> 성산일출봉 <span class="text-subtle text-xs">· 4일차(1/16)</span></div>
+    <div class="bg-white rounded-xl p-3 text-sm"><b class="text-lava">12</b> 김녕 해안 <span class="text-subtle text-xs">· 4일차(1/16)</span></div>
+    <div class="bg-white rounded-xl p-3 text-sm"><b class="text-tuff">13</b> 송악산 <span class="text-subtle text-xs">· 5일차(1/17)</span></div>
+  </div>
+</section>
+
+<!-- ===================== 답사지 카드 ===================== -->
+<section id="sites" class="pt-12">
+  <h2 class="text-2xl font-extrabold">답사지별 가이드</h2>
+  <p class="mt-2 text-sm text-subtle">카드를 눌러 펼치세요. 상단 <b>해설 수준</b>을 &lsquo;교사 심화&rsquo;로 바꾸면 심화 해설이 추가됩니다.</p>
+
+  <div class="mt-5 flex flex-wrap gap-2 noprint" id="filters">
+    <button class="chip active px-3.5 py-1.5 rounded-full border border-cyan-200 text-xs font-bold bg-white" data-f="all">전체 13</button>
+    <button class="chip px-3.5 py-1.5 rounded-full border border-cyan-200 text-xs font-bold bg-white" data-f="hydro">수성화산</button>
+    <button class="chip px-3.5 py-1.5 rounded-full border border-cyan-200 text-xs font-bold bg-white" data-f="lava">용암지형</button>
+    <button class="chip px-3.5 py-1.5 rounded-full border border-cyan-200 text-xs font-bold bg-white" data-f="sed">퇴적·화석</button>
+    <button class="chip px-3.5 py-1.5 rounded-full border border-cyan-200 text-xs font-bold bg-white" data-f="water">지하수</button>
+    <button class="chip px-3.5 py-1.5 rounded-full border border-cyan-200 text-xs font-bold bg-white" data-f="eco">생태</button>
+    <button class="chip px-3.5 py-1.5 rounded-full border border-cyan-200 text-xs font-bold bg-white" data-f="career">진로</button>
+  </div>
+
+  <div id="cardList" class="mt-5 space-y-3.5">
+
+  <!-- 01 돌문화공원 -->
+  <article class="card bg-white rounded-2xl shadow-sm overflow-hidden" data-cat="water eco">
+    <button class="w-full text-left px-5 py-4 flex items-start gap-3.5">
+      <span class="shrink-0 w-9 h-9 rounded-xl bg-sea text-white grid place-items-center font-extrabold text-sm">01</span>
+      <span class="flex-1">
+        <span class="block font-extrabold">제주돌문화공원</span>
+        <span class="block text-xs text-subtle mt-0.5">답사 전체의 &lsquo;목차&rsquo; · 돌박물관 · 설문대할망 · 33.44°N 126.72°E</span>
+      </span>
+      <svg class="chev shrink-0 w-5 h-5 mt-1 text-subtle" viewBox="0 0 20 20"><path d="M5.5 7.5 10 12l4.5-4.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+    </button>
+    <div class="card-body"><div class="inner"><div class="px-5 pb-5 space-y-4">
+      <p class="text-[15px] leading-relaxed">
+        답사 <b>첫날 첫 지점</b>으로 배치하는 것이 정답입니다.
+        앞으로 5일간 현장에서 만날 개념 — 용암의 종류, 오름, 화산탄, 주상절리, 지하수 —
+        을 실물 표본과 전시로 <b>한 번에 예습</b>할 수 있기 때문입니다.
+        여기서 본 것을 나중에 현장에서 다시 만나게 하는 구조로 설계하세요.
+      </p>
+      <div class="bg-cyan-50 rounded-xl p-4">
+        <p class="text-sm font-extrabold text-sea-dark">여기서 반드시 짚고 갈 것 — 뒤에 나올 지점의 예고편</p>
+        <ul class="mt-2 space-y-1.5 text-sm text-slate-700 leading-relaxed">
+          <li>· <b>파호이호이 vs 아아 용암</b> 표본 → 2일차 비양도, 4일차 김녕에서 실물로 재확인</li>
+          <li>· <b>화산탄·화산력</b> → 비양도의 국내 최대 화산탄, 송악산의 부가화산력으로 연결</li>
+          <li>· <b>제주 지하수 모식도</b> → 3일차 천제연폭포에서 물이 솟는 지점을 직접 봄</li>
+          <li>· <b>화석</b> → 3일차 서귀포층에서 직접 찾음</li>
+        </ul>
+        <p class="text-sm mt-3 leading-relaxed text-slate-700">
+          <b>설문대할망 전시관</b>도 그냥 지나치지 마세요. 설문대할망 신화는
+          &ldquo;치마로 흙을 날라 한라산을 쌓고, 흘린 흙이 오름이 되었다&rdquo;는 이야기입니다.
+          <b>과학적 설명이 없던 시대에 사람들이 만든 지형 형성 가설</b>로 읽으면,
+          신화와 과학을 대립이 아니라 &lsquo;설명하려는 같은 시도&rsquo;로 다룰 수 있습니다.
+        </p>
+      </div>
+      <div class="deep deep-box rounded-xl p-4">
+        <p class="font-extrabold text-sea-dark text-sm">교사 심화</p>
+        <ul class="mt-2 space-y-1.5 text-sm leading-relaxed text-slate-700">
+          <li>· 전통 초가의 <b>통시(돗통시)</b>는 인분을 돼지 사료로 순환시키는 구조입니다. 화산섬이라 <b>물이 귀하고 토양이 얇아</b> 물질 순환을 극단적으로 압축한 결과 — 지질 조건이 생활양식을 규정한 사례로 다루면 지구과학·사회 융합이 됩니다.</li>
+          <li>· 돌담(밭담)도 마찬가지입니다. 밭에서 골라낸 현무암을 쌓아 <b>바람을 막고 경계를 표시</b>했습니다. 구멍이 많아 바람이 통과하기 때문에 오히려 잘 무너지지 않는다는 점이 핵심 — 4일차 김녕 해안에서 기공 많은 현무암을 직접 만져본 뒤 다시 이야기하면 이해가 깊어집니다.</li>
+          <li>· 석부작 전시장은 <b>암석 위에 착생하는 식물</b>을 보여줍니다. 토양이 얇은 화산섬 식생의 축소판입니다.</li>
+          <li>· 운영 팁: 실내 전시가 많아 <b>우천 시 대체 일정으로도 유용</b>합니다. 1일차에 항공 지연이 생기면 이 지점의 체류를 늘리는 방식으로 흡수할 수 있습니다.</li>
+        </ul>
+      </div>
+      <div class="rounded-xl border border-slate-200 p-4">
+        <p class="text-sm font-extrabold">학생 발문</p>
+        <ol class="mt-2 space-y-1 text-sm text-slate-700 list-decimal list-inside">
+          <li>설문대할망 신화는 제주 지형을 어떻게 설명하는가? 과학적 설명과 무엇이 같고 무엇이 다른가?</li>
+          <li>제주 사람들은 왜 구멍 뚫린 돌을 그대로 쌓아 담을 만들었을까?</li>
+          <li>오늘 본 표본 중 앞으로 현장에서 직접 볼 것 같은 것 3가지를 골라라.</li>
+        </ol>
+      </div>
+    
+      <div class="pt-1"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%A0%9C%EC%A3%BC%EB%8F%8C%EB%AC%B8%ED%99%94%EA%B3%B5%EC%9B%90" target="_blank" rel="noopener" class="inline-block text-sm font-bold text-sea hover:underline">구글 지도에서 보기 →</a></div>
+    </div></div></div>
+  </article>
+
+  <!-- 02 사려니숲길 -->
+  <article class="card bg-white rounded-2xl shadow-sm overflow-hidden" data-cat="eco">
+    <button class="w-full text-left px-5 py-4 flex items-start gap-3.5">
+      <span class="shrink-0 w-9 h-9 rounded-xl bg-green-600 text-white grid place-items-center font-extrabold text-sm">02</span>
+      <span class="flex-1">
+        <span class="block font-extrabold">사려니숲길</span>
+        <span class="block text-xs text-subtle mt-0.5">삼나무 조림지 · 침엽수림과 활엽수림 비교 · 33.42°N 126.66°E</span>
+      </span>
+      <svg class="chev shrink-0 w-5 h-5 mt-1 text-subtle" viewBox="0 0 20 20"><path d="M5.5 7.5 10 12l4.5-4.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+    </button>
+    <div class="card-body"><div class="inner"><div class="px-5 pb-5 space-y-4">
+      <p class="text-[15px] leading-relaxed">
+        해발 500~600m의 완만한 숲길입니다. 무장애 구간이 있어 <b>단체 이동이 쉽고 안전</b>합니다.
+        삼나무가 줄지어 선 구간이 유명하지만, 이 숲의 교육적 가치는 다른 데 있습니다.
+        <b>여기 삼나무는 자연림이 아니라 사람이 심은 조림지</b>입니다.
+      </p>
+      <div class="bg-green-50 rounded-xl p-4">
+        <p class="text-sm font-extrabold text-green-900">현장에서 볼 것</p>
+        <ul class="mt-2 space-y-1.5 text-sm text-slate-700 leading-relaxed">
+          <li>· <b>잎차례</b> — 가지와 잎이 어긋나게 붙어 위아래가 서로 그늘지지 않도록 배열되어 있습니다. 아래에서 위를 올려다보면 잎이 빈틈없이 하늘을 덮은 <b>잎 모자이크</b>가 보입니다.</li>
+          <li>· <b>삼나무림 vs 활엽수림</b> — 바닥의 밝기, 하층식생의 양, 낙엽의 두께를 비교하세요. 침엽수 조림지는 바닥이 어둡고 하층식생이 빈약합니다.</li>
+          <li>· <b>천남성</b> — 사약의 재료로 알려진 유독식물. 겨울에는 붉은 열매가 눈에 띕니다. <b>절대 만지거나 맛보지 않도록</b> 사전 지도하세요.</li>
+        </ul>
+      </div>
+      <div class="deep deep-box rounded-xl p-4">
+        <p class="font-extrabold text-sea-dark text-sm">교사 심화</p>
+        <ul class="mt-2 space-y-1.5 text-sm leading-relaxed text-slate-700">
+          <li>· 삼나무(<i>Cryptomeria japonica</i>)는 <b>속성수로 대량 조림</b>된 수종입니다. 빨리 자라 목재 수급에는 유리했지만, 단일 수종 조림은 생물다양성이 낮고 병해충에 취약합니다. 최근 제주에서는 <b>삼나무 벌채와 활엽수 전환</b>을 두고 찬반이 갈립니다 — 실제 지역 이슈라 토론 소재로 훌륭합니다.</li>
+          <li>· 잎차례를 &lsquo;광합성 효율&rsquo;로 설명할 때는 <b>발산각</b> 개념까지 연결할 수 있습니다. 잎이 겹치지 않게 배열되는 각도가 피보나치 수열과 관련된다는 이야기는 수학 교과와 이어집니다.</li>
+          <li>· 겨울 답사의 이점: 활엽수의 잎이 진 상태라 <b>수형과 가지 구조가 그대로 보입니다.</b> 여름보다 가지 배열 관찰에 오히려 유리합니다.</li>
+          <li>· 안전: 겨울철 노면 결빙 가능. 해발 500m대라 시내보다 <b>2~3°C 낮고 바람이 셉니다.</b> 방한 안내 필수.</li>
+        </ul>
+      </div>
+    
+      <div class="pt-1"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%82%AC%EB%A0%A4%EB%8B%88%EC%88%B2%EA%B8%B8" target="_blank" rel="noopener" class="inline-block text-sm font-bold text-sea hover:underline">구글 지도에서 보기 →</a></div>
+    </div></div></div>
+  </article>
+
+  <!-- 03 한림공원 -->
+  <article class="card bg-white rounded-2xl shadow-sm overflow-hidden" data-cat="lava">
+    <button class="w-full text-left px-5 py-4 flex items-start gap-3.5">
+      <span class="shrink-0 w-9 h-9 rounded-xl bg-lava text-white grid place-items-center font-extrabold text-sm">03</span>
+      <span class="flex-1">
+        <span class="block font-extrabold">한림공원 협재굴 · 쌍용굴</span>
+        <span class="block text-xs text-subtle mt-0.5">세계적으로 드문 &lsquo;석회 장식이 있는 용암동굴&rsquo; · 33.39°N 126.24°E</span>
+      </span>
+      <svg class="chev shrink-0 w-5 h-5 mt-1 text-subtle" viewBox="0 0 20 20"><path d="M5.5 7.5 10 12l4.5-4.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+    </button>
+    <div class="card-body"><div class="inner"><div class="px-5 pb-5 space-y-4">
+      <p class="text-[15px] leading-relaxed">
+        이 동굴이 특별한 이유는 <b>두 종류의 동굴이 겹쳐 있다</b>는 점입니다.
+        용암이 흘러 만든 <b>용암동굴</b>인데, 그 안에 석회동굴에서나 보이는
+        <b>종유석·석순</b>이 자라고 있습니다. 원래 함께 있기 어려운 조합입니다.
+      </p>
+      <div class="bg-orange-50 rounded-xl p-4">
+        <p class="text-sm font-extrabold text-lava-dark">왜 함께 있기 어려운가, 그런데 왜 있는가</p>
+        <p class="text-sm mt-1.5 leading-relaxed text-slate-700">
+          종유석은 <b>탄산칼슘</b>이 물에 녹았다가 다시 굳어야 만들어집니다.
+          그런데 제주 현무암에는 탄산칼슘이 거의 없습니다. 그러면 이 석회는 어디서 왔을까요?
+        </p>
+        <p class="text-sm mt-2.5 leading-relaxed text-slate-700">
+          답은 <b>동굴 위를 덮고 있는 하얀 모래</b>입니다.
+          협재 일대 해변의 모래는 규사가 아니라 <b>조개껍데기가 잘게 부서진 패사</b>입니다.
+          이 패사층이 바람에 실려 동굴 위에 쌓였고, 빗물이 패사를 통과하며 탄산칼슘을 녹여 내려와
+          동굴 천장에서 다시 침전한 것입니다.
+          그래서 이런 동굴을 <b>위종유동(僞鍾乳洞)</b> — &lsquo;가짜 종유동&rsquo;이라 부릅니다.
+        </p>
+      </div>
+      <figure class="bg-slate-50 rounded-xl p-4">
+        <svg viewBox="0 0 600 250" class="w-full h-auto" role="img" aria-label="위종유동 형성 모식도">
+          <rect width="600" height="250" fill="#F8FAFC"/>
+          <rect x="30" y="40" width="540" height="42" fill="#FEF9C3" stroke="#CA8A04"/>
+          <g fill="#FDE68A"><circle cx="90" cy="60" r="4"/><circle cx="150" cy="66" r="3.5"/><circle cx="220" cy="56" r="4"/><circle cx="300" cy="64" r="3.5"/><circle cx="380" cy="58" r="4"/><circle cx="460" cy="66" r="3.5"/><circle cx="520" cy="58" r="4"/></g>
+          <text x="40" y="34" font-size="12" font-weight="800" fill="#854D0E">① 조개껍데기 모래(패사)가 바람에 실려 덮임 — 탄산칼슘 공급원</text>
+          <rect x="30" y="82" width="540" height="130" fill="#475569"/>
+          <text x="44" y="102" font-size="11" font-weight="700" fill="#CBD5E1">현무암 용암층</text>
+          <path d="M120 190 Q300 120 480 190 L480 205 L120 205 Z" fill="#0B1220"/>
+          <g stroke="#38BDF8" stroke-width="1.6" stroke-dasharray="3 3" fill="none">
+            <path d="M200 20 L200 145"/><path d="M300 20 L300 128"/><path d="M400 20 L400 145"/>
+          </g>
+          <text x="192" y="16" font-size="10" fill="#0284C7">빗물</text>
+          <g fill="#E7E5E4">
+            <path d="M196 145 l5 22 l-10 0 Z"/><path d="M296 128 l5 26 l-10 0 Z"/><path d="M396 145 l5 20 l-10 0 Z"/>
+            <path d="M196 205 l5 -14 l-10 0 Z"/><path d="M296 205 l5 -18 l-10 0 Z"/><path d="M396 205 l5 -12 l-10 0 Z"/>
+          </g>
+          <text x="326" y="176" font-size="11" font-weight="700" fill="#F1F5F9">② 탄산칼슘이 녹아 내려와 재침전</text>
+          <text x="120" y="232" font-size="11.5" font-weight="800" fill="#1F2937">결과: 용암이 만든 굴 + 석회가 만든 장식 = 위종유동</text>
+        </svg>
+        <figcaption class="text-[11px] text-subtle mt-2">그림 3. 위종유동 형성 원리. <b>동굴 위에 무엇이 덮여 있는가</b>가 결정적이라는 점이 핵심입니다.</figcaption>
+      </figure>
+      <div class="deep deep-box rounded-xl p-4">
+        <p class="font-extrabold text-sea-dark text-sm">교사 심화</p>
+        <ul class="mt-2 space-y-1.5 text-sm leading-relaxed text-slate-700">
+          <li>· 용암동굴 자체의 형성 기작도 짚어주세요. 용암류의 <b>표면이 먼저 식어 굳고 내부의 뜨거운 용암이 계속 흘러 빠져나가면</b> 빈 관이 남습니다. 동굴 벽의 <b>용암선반·용암유선</b>이 당시 용암면의 높이를 기록한 흔적입니다.</li>
+          <li>· 제주 용암동굴계(거문오름 용암동굴계)는 약 <b>10만~30만 년 전</b> 형성으로 추정되며, 만장굴·김녕굴 등이 여기 속해 세계자연유산으로 등재되었습니다.</li>
+          <li>· 국내 비교: 강원 삼척 환선굴·대금굴은 <b>고생대 조선누층군 석회암</b>에 발달한 진짜 석회동굴입니다. &ldquo;장식은 비슷한데 굴을 만든 원인이 다르다&rdquo;는 대비가 학생에게 강한 인상을 남깁니다.</li>
+          <li>· 발문 설계: 종유석을 먼저 보여주고 <b>&ldquo;여기는 석회암 지대인가?&rdquo;</b>라고 물으면 대부분 &ldquo;그렇다&rdquo;고 답합니다. 그 뒤 현무암 벽을 만지게 하면 인지 갈등이 생기고, 그 상태에서 해변 모래를 보여주면 스스로 답을 찾습니다.</li>
+        </ul>
+      </div>
+      <div class="rounded-xl border border-slate-200 p-4">
+        <p class="text-sm font-extrabold">학생 발문</p>
+        <ol class="mt-2 space-y-1 text-sm text-slate-700 list-decimal list-inside">
+          <li>이 동굴을 만든 것과 이 종유석을 만든 것은 같은 힘인가, 다른 힘인가?</li>
+          <li>협재 해변의 모래가 하얀 이유는? 우리나라 다른 해변 모래와 무엇이 다른가?</li>
+          <li>만약 동굴 위에 패사층이 없었다면 이 동굴은 어떤 모습이었을까?</li>
+        </ol>
+      </div>
+    
+      <div class="pt-1"><a href="https://www.google.com/maps/search/?api=1&amp;query=%ED%95%9C%EB%A6%BC%EA%B3%B5%EC%9B%90%20%ED%98%91%EC%9E%AC%EA%B5%B4%20%EC%8C%8D%EC%9A%A9%EA%B5%B4" target="_blank" rel="noopener" class="inline-block text-sm font-bold text-sea hover:underline">구글 지도에서 보기 →</a></div>
+    </div></div></div>
+  </article>
+
+  <!-- 04 비양도 -->
+  <article class="card bg-white rounded-2xl shadow-sm overflow-hidden" data-cat="lava hydro eco">
+    <button class="w-full text-left px-5 py-4 flex items-start gap-3.5">
+      <span class="shrink-0 w-9 h-9 rounded-xl bg-lava text-white grid place-items-center font-extrabold text-sm">04</span>
+      <span class="flex-1">
+        <span class="block font-extrabold">비양도</span>
+        <span class="block text-xs text-subtle mt-0.5">파호이호이 ↔ 아아 용암 · 국내 최대 화산탄 · 펄렁못 · 33.40°N 126.22°E</span>
+      </span>
+      <svg class="chev shrink-0 w-5 h-5 mt-1 text-subtle" viewBox="0 0 20 20"><path d="M5.5 7.5 10 12l4.5-4.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+    </button>
+    <div class="card-body"><div class="inner"><div class="px-5 pb-5 space-y-4">
+      <p class="text-[15px] leading-relaxed">
+        한림항에서 배로 15분. <b>섬 하나가 통째로 화산체</b>인 곳이라,
+        해안을 한 바퀴 도는 것만으로 화산 지형을 훑을 수 있습니다.
+        무엇보다 <b>두 종류의 용암을 몇 걸음 사이에서 비교</b>할 수 있다는 점이 최대 강점입니다.
+      </p>
+      <figure class="bg-slate-50 rounded-xl p-4">
+        <svg viewBox="0 0 620 260" class="w-full h-auto" role="img" aria-label="파호이호이 용암과 아아 용암 비교">
+          <rect width="620" height="260" fill="#F8FAFC"/>
+          <text x="20" y="24" font-size="13" font-weight="800" fill="#C2410C">파호이호이 용암 (밧줄구조)</text>
+          <g transform="translate(20,36)">
+            <rect x="0" y="60" width="260" height="60" fill="#475569"/>
+            <g stroke="#94A3B8" stroke-width="2.4" fill="none">
+              <path d="M10 62 q30 -14 60 0 q30 14 60 0 q30 -14 60 0 q30 14 60 0"/>
+              <path d="M10 74 q30 -12 60 0 q30 12 60 0 q30 -12 60 0 q30 12 60 0"/>
+              <path d="M10 86 q30 -10 60 0 q30 10 60 0 q30 -10 60 0 q30 10 60 0"/>
+            </g>
+            <text x="0" y="140" font-size="11" fill="#475569">· 표면이 매끈하고 밧줄을 꼬아놓은 듯한 주름</text>
+            <text x="0" y="156" font-size="11" fill="#475569">· 점성이 낮고 온도가 높음 · 천천히 흐름</text>
+            <text x="0" y="172" font-size="11" fill="#475569">· 걷기 쉬움 → 조간대 생물이 붙어 살기 좋음</text>
+            <text x="0" y="192" font-size="11" font-weight="700" fill="#0E7490">→ 4일차 김녕에서 투물러스와 함께 재확인</text>
+          </g>
+          <line x1="310" y1="30" x2="310" y2="230" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="4 4"/>
+          <text x="330" y="24" font-size="13" font-weight="800" fill="#7C2D12">아아 용암 (클링커)</text>
+          <g transform="translate(330,36)">
+            <rect x="0" y="78" width="260" height="42" fill="#475569"/>
+            <g fill="#57534E">
+              <path d="M6 78 l10 -14 l12 12 l10 -16 l14 16 l12 -12 l10 14 Z"/>
+              <path d="M80 78 l12 -16 l10 12 l14 -14 l10 14 l12 -10 l10 14 Z"/>
+              <path d="M160 78 l10 -12 l14 14 l10 -16 l12 14 l10 -12 l12 12 Z"/>
+            </g>
+            <text x="0" y="140" font-size="11" fill="#475569">· 표면이 뾰족뾰족한 덩어리(클링커)로 덮임</text>
+            <text x="0" y="156" font-size="11" fill="#475569">· 점성이 높고 온도가 낮음 · 밀려가듯 이동</text>
+            <text x="0" y="172" font-size="11" fill="#475569">· 걷기 매우 어려움 → 발목 부상 주의</text>
+            <text x="0" y="192" font-size="11" font-weight="700" fill="#B91C1C">→ 학생 이동 시 반드시 대열 통제</text>
+          </g>
+          <text x="20" y="252" font-size="11.5" font-weight="700" fill="#1F2937">같은 마그마인데 표면이 다른 이유 = 온도와 점성, 그리고 흐르는 속도</text>
+        </svg>
+        <figcaption class="text-[11px] text-subtle mt-2">그림 4. 두 용암의 비교. 하와이어 이름을 그대로 쓰는 국제 용어입니다.</figcaption>
+      </figure>
+      <div class="bg-orange-50 rounded-xl p-4">
+        <p class="text-sm font-extrabold text-lava-dark">비양도에서 챙길 세 가지</p>
+        <ul class="mt-2 space-y-1.5 text-sm text-slate-700 leading-relaxed">
+          <li>· <b>국내 최대 화산탄</b> — 분화구에서 튀어나온 용암 덩어리가 공중에서 회전하며 굳은 것. 표면의 <b>빵껍질 구조</b>와 방추형 모양을 확인하세요.</li>
+          <li>· <b>펄렁못</b> — 용암 위에 바닷물이 드나드는 <b>염습지</b>. 밀물 때 지하로 바닷물이 들어옵니다. 습지 생태와 물의 이동을 함께 다룰 수 있습니다.</li>
+          <li>· <b>조간대 생물</b> — 보말, 군부, 삿갓조개, 소라게. 용암 절리 틈에 숨는 이유를 물어보세요(파도·건조·포식자).</li>
+        </ul>
+      </div>
+      <div class="deep deep-box rounded-xl p-4">
+        <p class="font-extrabold text-sea-dark text-sm">교사 심화</p>
+        <ul class="mt-2 space-y-1.5 text-sm leading-relaxed text-slate-700">
+          <li>· <b>비양도 연대 논쟁</b>은 이 답사의 백미입니다. <i>고려사</i>에 1002년·1007년 탐라의 화산 분출 기록이 있어 오랫동안 비양도가 그 화산으로 지목되었습니다. 그러나 안웅산(2016)의 방사성탄소·광여기루미네선스 연대 측정 결과 비양도는 <b>최소 4,500년 전 이전</b>에 이미 분출한 것으로 나타나, 1002년설은 성립하기 어려워졌습니다.</li>
+          <li>· 같은 연구는 1002년·1007년 두 기록을 <b>하나의 화산에서 일어난 일련의 사건</b>으로 재해석하고, 그 화산을 <b>송악산</b>으로 추정했습니다(5일차와 직접 연결). &ldquo;문헌 기록과 연대측정이 충돌할 때 무엇을 믿는가&rdquo;는 과학의 본성을 다루기에 최적의 사례입니다.</li>
+          <li>· 화산탄 분류: 방추형(spindle), 빵껍질형(bread-crust), 소똥형(cow-dung). 형태가 <b>튀어나올 때의 점성과 비행 중 냉각 속도</b>를 반영합니다.</li>
+          <li>· 배편이 <b>기상에 따라 결항</b>됩니다. 겨울 북서계절풍이 강한 날은 전날 저녁에 반드시 확인하고, 결항 시 수월봉 체류를 늘리는 대안을 미리 준비하세요.</li>
+        </ul>
+      </div>
+      <div class="rounded-xl border border-slate-200 p-4">
+        <p class="text-sm font-extrabold">학생 발문</p>
+        <ol class="mt-2 space-y-1 text-sm text-slate-700 list-decimal list-inside">
+          <li>같은 화산에서 나온 용암인데 왜 표면이 다른가?</li>
+          <li>화산탄은 어느 방향에서 날아왔을까? 어떻게 추정하겠는가?</li>
+          <li>문헌에는 1002년 분화 기록이 있는데 암석 연대는 4,500년보다 오래되었다. 무엇을 믿어야 할까?</li>
+        </ol>
+      </div>
+    
+      <div class="pt-1"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EB%B9%84%EC%96%91%EB%8F%84" target="_blank" rel="noopener" class="inline-block text-sm font-bold text-sea hover:underline">구글 지도에서 보기 →</a> &nbsp;·&nbsp; <a href="https://www.google.com/maps/search/?api=1&amp;query=%ED%95%9C%EB%A6%BC%ED%95%AD%20%EB%B9%84%EC%96%91%EB%8F%84%20%EB%8F%84%ED%95%AD%EC%84%A0%20%EC%84%A0%EC%B0%A9%EC%9E%A5" target="_blank" rel="noopener" class="inline-block text-sm font-bold text-sea hover:underline">한림항(선착장) →</a></div>
+    </div></div></div>
+  </article>
+
+  <!-- 05 수월봉 -->
+  <article class="card bg-white rounded-2xl shadow-sm overflow-hidden" data-cat="hydro sed">
+    <button class="w-full text-left px-5 py-4 flex items-start gap-3.5">
+      <span class="shrink-0 w-9 h-9 rounded-xl bg-tuff text-white grid place-items-center font-extrabold text-sm">05</span>
+      <span class="flex-1">
+        <span class="block font-extrabold">수월봉</span>
+        <span class="block text-xs text-subtle mt-0.5">화쇄난류층 세계 최고 노두 · 약 1.7만 년 전 · 33.29°N 126.17°E</span>
+      </span>
+      <svg class="chev shrink-0 w-5 h-5 mt-1 text-subtle" viewBox="0 0 20 20"><path d="M5.5 7.5 10 12l4.5-4.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+    </button>
+    <div class="card-body"><div class="inner"><div class="px-5 pb-5 space-y-4">
+      <p class="text-[15px] leading-relaxed">
+        이 코스에서 <b>학술적으로 가장 중요한 지점</b>입니다.
+        수월봉 해안 절벽의 화산쇄설층은 <b>화쇄난류(pyroclastic surge) 퇴적층의 세계 최고 노두</b>로 인정받아,
+        <i>Encyclopedia of Volcanoes</i>를 비롯한 국제 화산학 교재에 실려 있습니다.
+        <b>전 세계 화산학자가 교과서로 삼는 절벽을 학생이 직접 볼 수 있습니다.</b>
+      </p>
+      <div class="bg-amber-50 rounded-xl p-4">
+        <p class="text-sm font-extrabold text-amber-900">화쇄난류란 무엇인가 — 한 문장으로</p>
+        <p class="text-sm mt-1.5 leading-relaxed text-slate-700">
+          마그마가 지하수·바닷물과 만나 폭발할 때, 화산재와 수증기가 섞인 덩어리가
+          <b>공중으로 솟는 대신 지면을 따라 옆으로 빠르게 퍼져 나가는</b> 흐름입니다.
+          지면을 훑고 지나가기 때문에 쌓인 층에
+          <b>물결 모양의 사층리와 연흔</b>이 남습니다. 화산재인데 퇴적 구조가 하천 퇴적물처럼 생긴 이유입니다.
+        </p>
+      </div>
+      <figure class="bg-slate-50 rounded-xl p-4">
+        <svg viewBox="0 0 620 280" class="w-full h-auto" role="img" aria-label="화쇄난류와 탄낭구조 모식도">
+          <rect width="620" height="280" fill="#F8FAFC"/>
+          <text x="20" y="24" font-size="13" font-weight="800" fill="#B45309">화쇄난류의 이동과 퇴적</text>
+          <path d="M40 190 L110 120 L180 190 Z" fill="#78716C"/>
+          <path d="M96 132 q14 -10 28 0" fill="#0B1220"/>
+          <g stroke="#F59E0B" stroke-width="2" fill="none" opacity=".8">
+            <path d="M124 130 q60 -30 120 10"/><path d="M124 138 q70 -14 140 24"/>
+          </g>
+          <path d="M180 190 q90 -22 180 6 q90 26 200 -2" fill="none" stroke="#D97706" stroke-width="10" opacity=".35" stroke-linecap="round"/>
+          <text x="292" y="166" font-size="11" font-weight="700" fill="#B45309">지면을 따라 옆으로 퍼지는 흐름 (surge)</text>
+          <rect x="180" y="196" width="410" height="58" fill="#FEF3C7" stroke="#D97706"/>
+          <g stroke="#B45309" stroke-width="1.2" fill="none">
+            <path d="M186 206 q40 -8 80 0 q40 8 80 0 q40 -8 80 0 q40 8 80 0 q30 -6 60 0"/>
+            <path d="M186 220 q40 8 80 0 q40 -8 80 0 q40 8 80 0 q40 -8 80 0 q30 6 60 0"/>
+            <path d="M186 234 q40 -6 80 0 q40 6 80 0 q40 -6 80 0 q40 6 80 0 q30 -4 60 0"/>
+          </g>
+          <circle cx="330" cy="212" r="11" fill="#57534E"/>
+          <path d="M319 212 q11 14 22 0" fill="none" stroke="#92400E" stroke-width="1.6"/>
+          <path d="M316 222 q14 12 28 0" fill="none" stroke="#92400E" stroke-width="1.4"/>
+          <path d="M313 232 q17 10 34 0" fill="none" stroke="#92400E" stroke-width="1.2"/>
+          <text x="352" y="212" font-size="11" font-weight="800" fill="#7C2D12">탄낭구조(bomb sag)</text>
+          <text x="352" y="226" font-size="10" fill="#92400E">날아온 암괴가 아직 무른 층에 박히며</text>
+          <text x="352" y="239" font-size="10" fill="#92400E">아래 층을 눌러 휘게 만든 흔적</text>
+          <text x="20" y="272" font-size="11.5" font-weight="700" fill="#1F2937">탄낭구조는 &lsquo;이 층이 쌓일 때 아직 물러 있었다&rsquo;는 직접 증거 — 지층의 상하 판단에도 쓰입니다.</text>
+        </svg>
+        <figcaption class="text-[11px] text-subtle mt-2">그림 5. 화쇄난류 퇴적층과 탄낭구조. 절벽면에서 실제로 찾아보게 하세요.</figcaption>
+      </figure>
+      <div class="rounded-xl bg-slate-50 p-4">
+        <p class="text-sm font-extrabold">현장에서 찾을 4가지</p>
+        <ul class="mt-2 space-y-1.5 text-sm text-slate-700 leading-relaxed">
+          <li>· <b>사층리·연흔</b> — 화산재층인데 물결 모양. 흐름 방향을 지시합니다.</li>
+          <li>· <b>탄낭구조</b> — 큰 돌이 박히며 아래 층을 눌러 휘게 한 자리.</li>
+          <li>· <b>녹고의 눈물</b> — 절벽에서 물이 새어 나오는 지점. 위쪽 화산재층이 머금은 물이 아래 경계에서 흘러나오는 <b>지하수 용출</b>입니다. 여기 사는 <b>민물게</b>가 담수라는 증거.</li>
+          <li>· <b>일제 동굴진지</b> — 북쪽 해안의 인공 굴. 태평양전쟁 말기 유적으로, 절벽이 파기 쉬운 화산재층이라 가능했습니다. <b>지질이 역사를 규정한</b> 사례.</li>
+        </ul>
+      </div>
+      <div class="deep deep-box rounded-xl p-4">
+        <p class="font-extrabold text-sea-dark text-sm">교사 심화</p>
+        <ul class="mt-2 space-y-1.5 text-sm leading-relaxed text-slate-700">
+          <li>· 수월봉은 <b>응회환(tuff ring)</b>입니다. 성산일출봉의 <b>응회구(tuff cone)</b>와 구분하세요. 응회환은 경사가 완만하고 넓게 퍼지며, 응회구는 좁고 가파릅니다. <b>같은 수성화산이라도 물의 양과 폭발 조건에 따라 형태가 갈립니다</b> — 05번과 11번을 반드시 짝지어 설명하세요.</li>
+          <li>· 화쇄난류(surge) vs 화쇄류(flow): 밀도가 낮고 난류성이면 surge, 밀도가 높으면 flow입니다. Surge는 지형을 타고 넘어가고 flow는 골짜기를 따릅니다.</li>
+          <li>· &lsquo;녹고의 눈물&rsquo;은 <b>부유(준부유)지하수</b>의 대표 사례입니다. 제주 지하수 3형(기저·준기저·부유)을 설명할 때 실물 사례로 쓰면 좋습니다 → 9번 천제연폭포와 연결.</li>
+          <li>· 안전: 절벽에서 <b>낙석</b>이 발생합니다. 위험 구간은 통제되며, 기상 악화 뒤에는 탐방로가 폐쇄되기도 합니다. 방문 전 반드시 확인하세요.</li>
+          <li>· <b>지질해설사 해설을 사전 신청</b>하면 일반 개방 구간 밖의 설명까지 들을 수 있습니다. 2026년 답사 점검사항에도 명시된 항목입니다.</li>
+        </ul>
+      </div>
+      <div class="rounded-xl border border-slate-200 p-4">
+        <p class="text-sm font-extrabold">학생 발문</p>
+        <ol class="mt-2 space-y-1 text-sm text-slate-700 list-decimal list-inside">
+          <li>화산재가 쌓인 층인데 왜 물결무늬가 있을까?</li>
+          <li>이 절벽에서 지층의 위아래를 어떻게 판단하겠는가? 근거 두 가지를 들어라.</li>
+          <li>바다 바로 옆인데 절벽에서 나오는 물에 민물게가 산다. 이 물은 어디서 왔을까?</li>
+        </ol>
+      </div>
+    
+      <div class="pt-1"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%88%98%EC%9B%94%EB%B4%89%20%EC%97%89%EC%95%8C%ED%95%B4%EC%95%88" target="_blank" rel="noopener" class="inline-block text-sm font-bold text-sea hover:underline">구글 지도에서 보기 →</a> &nbsp;·&nbsp; <a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%88%98%EC%9B%94%EB%B4%89%20%EC%A0%84%EB%A7%9D%EB%8C%80" target="_blank" rel="noopener" class="inline-block text-sm font-bold text-sea hover:underline">수월봉 전망대 →</a></div>
+    </div></div></div>
+  </article>
+
+  <!-- 06 국가태풍센터 -->
+  <article class="card bg-white rounded-2xl shadow-sm overflow-hidden" data-cat="career">
+    <button class="w-full text-left px-5 py-4 flex items-start gap-3.5">
+      <span class="shrink-0 w-9 h-9 rounded-xl bg-violet-600 text-white grid place-items-center font-extrabold text-sm">06</span>
+      <span class="flex-1">
+        <span class="block font-extrabold">국가태풍센터</span>
+        <span class="block text-xs text-subtle mt-0.5">진로 연계 · 수치예보와 AI · 예보실 견학 · 33.30°N 126.69°E</span>
+      </span>
+      <svg class="chev shrink-0 w-5 h-5 mt-1 text-subtle" viewBox="0 0 20 20"><path d="M5.5 7.5 10 12l4.5-4.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+    </button>
+    <div class="card-body"><div class="inner"><div class="px-5 pb-5 space-y-4">
+      <p class="text-[15px] leading-relaxed">
+        기상청 소속으로 태풍 예보·분석·연구를 전담하는 기관입니다.
+        제주 남동쪽에 있는 이유가 있습니다 — <b>우리나라로 오는 태풍이 대부분 이 앞바다를 지나기 때문</b>입니다.
+        위치 자체가 하나의 설명 자료입니다.
+      </p>
+      <div class="bg-violet-50 rounded-xl p-4">
+        <p class="text-sm font-extrabold text-violet-900">학생이 준비해 갈 질문 (사전 지도용)</p>
+        <ul class="mt-2 space-y-1.5 text-sm text-slate-700 leading-relaxed">
+          <li>· 수치예보 모델은 어떤 원리로 미래를 계산하나요? 왜 예보가 빗나가나요?</li>
+          <li>· AI 예보는 기존 수치모델을 대체하나요, 보완하나요?</li>
+          <li>· 슈퍼컴퓨터는 무엇을 계산하나요? 한 번 계산에 얼마나 걸리나요?</li>
+          <li>· 예보관이 되려면 어떤 학과·자격이 필요한가요? 하루 근무는 어떻게 돌아가나요?</li>
+          <li>· 예보가 틀렸을 때 어떤 절차로 검증하고 개선하나요?</li>
+        </ul>
+        <p class="text-xs mt-3 text-violet-800 font-semibold">
+          질문을 미리 나눠 담당자를 정해 두면 현장에서 침묵이 생기지 않습니다.
+          기관 견학은 <b>사전 전화 신청이 필수</b>이며, 예보실은 통제구역이라 인솔자 안내를 반드시 따라야 합니다.
+        </p>
+      </div>
+      <div class="deep deep-box rounded-xl p-4">
+        <p class="font-extrabold text-sea-dark text-sm">교사 심화 · 방문 전 5분 예습</p>
+        <ul class="mt-2 space-y-1.5 text-sm leading-relaxed text-slate-700">
+          <li>· <b>왜 예보에 한계가 있는가</b>: 대기는 초기 조건에 민감한 비선형계입니다. 초기값의 미세한 오차가 시간이 지나며 증폭되어, 결정론적 예보의 실용 한계가 대략 2주 안팎이라고 봅니다. 이것이 <b>앙상블 예보</b>(초기값을 조금씩 바꾼 여러 계산을 돌려 확률로 제시)를 쓰는 이유입니다.</li>
+          <li>· 이 개념을 미리 심어 두면, 학생이 &ldquo;왜 틀리냐&rdquo;가 아니라 <b>&ldquo;확률을 어떻게 읽어야 하냐&rdquo;</b>를 묻게 됩니다. 질문의 수준이 달라집니다.</li>
+          <li>· 태풍 진로 예측의 &lsquo;부채꼴&rsquo;은 오차 범위이지 태풍의 크기가 아닙니다. 학생 대부분이 오해하는 지점이라 사전에 짚어두면 좋습니다.</li>
+          <li>· 이 방문은 이 페이지 하단의 <b>실시간 날씨</b> 기능과 연결됩니다. 학생에게 직접 조작하게 하면서 &ldquo;이 예보는 어떻게 만들어졌을까&rdquo;를 묻는 마무리가 자연스럽습니다.</li>
+        </ul>
+      </div>
+    
+      <div class="pt-1"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EA%B5%AD%EA%B0%80%ED%83%9C%ED%92%8D%EC%84%BC%ED%84%B0" target="_blank" rel="noopener" class="inline-block text-sm font-bold text-sea hover:underline">구글 지도에서 보기 →</a></div>
+    </div></div></div>
+  </article>
+
+  <!-- 07 감귤농장 -->
+  <article class="card bg-white rounded-2xl shadow-sm overflow-hidden" data-cat="eco">
+    <button class="w-full text-left px-5 py-4 flex items-start gap-3.5">
+      <span class="shrink-0 w-9 h-9 rounded-xl bg-green-600 text-white grid place-items-center font-extrabold text-sm">07</span>
+      <span class="flex-1">
+        <span class="block font-extrabold">감귤 체험 농장</span>
+        <span class="block text-xs text-subtle mt-0.5">화산토양과 농업 · 레드향·한라봉 수확 · 서귀포 일원</span>
+      </span>
+      <svg class="chev shrink-0 w-5 h-5 mt-1 text-subtle" viewBox="0 0 20 20"><path d="M5.5 7.5 10 12l4.5-4.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+    </button>
+    <div class="card-body"><div class="inner"><div class="px-5 pb-5 space-y-4">
+      <p class="text-[15px] leading-relaxed">
+        체험 활동으로만 두기 아까운 지점입니다. <b>&ldquo;왜 하필 제주에서, 왜 하필 서귀포에서 감귤인가&rdquo;</b>
+        를 물으면 답사 전체의 지질·기후 내용이 한 번에 꿰어집니다.
+      </p>
+      <div class="bg-green-50 rounded-xl p-4">
+        <p class="text-sm font-extrabold text-green-900">세 가지 조건이 겹친 결과</p>
+        <ul class="mt-2 space-y-1.5 text-sm text-slate-700 leading-relaxed">
+          <li>· <b>기후</b> — 겨울 최저기온이 영하로 잘 내려가지 않습니다. 한라산이 북서계절풍을 막아 남사면(서귀포)이 특히 따뜻합니다.</li>
+          <li>· <b>토양</b> — 화산회토는 <b>물이 잘 빠집니다.</b> 감귤은 뿌리가 물에 잠기는 것을 싫어해 배수가 중요합니다.</li>
+          <li>· <b>물</b> — 비는 많이 오는데 지표수는 적습니다. 대신 <b>지하수</b>가 풍부해 관수가 가능합니다(→ 그림 1과 연결).</li>
+        </ul>
+        <p class="text-sm mt-3 leading-relaxed text-slate-700">
+          품종 이야기도 좋은 소재입니다. <b>한라봉·레드향·천혜향</b>은 모두 교배로 만든 만감류로,
+          노지 온주밀감보다 늦게 수확하고 당도가 높습니다. <b>1월 답사는 만감류 수확기와 겹칩니다.</b>
+        </p>
+      </div>
+      <div class="deep deep-box rounded-xl p-4">
+        <p class="font-extrabold text-sea-dark text-sm">교사 심화</p>
+        <ul class="mt-2 space-y-1.5 text-sm leading-relaxed text-slate-700">
+          <li>· 기후변화와 연결하면 무게가 실립니다. 온난화로 <b>감귤 재배 가능 지역이 북상</b>하고 있어 남해안 일부에서도 노지 재배가 시도되며, 제주 농가는 <b>아열대 작물 전환</b>을 검토하고 있습니다. &ldquo;30년 뒤 제주의 대표 작물은 무엇일까&rdquo;가 좋은 발문입니다.</li>
+          <li>· 당도(Brix)와 산도의 균형이 상품성을 결정합니다. 굴절당도계를 가져가면 <b>정량 측정 활동</b>이 가능합니다 — 나무 위치(햇빛 방향)별 당도 비교는 훌륭한 소규모 탐구가 됩니다.</li>
+          <li>· 운영 팁: 체험 일정은 <b>예상보다 일찍 끝나는 경우가 많습니다.</b> 남는 시간에 넣을 인근 대안 지점(서귀포층, 천제연 등)을 미리 준비해 두세요.</li>
+        </ul>
+      </div>
+    
+      <p class="text-[11px] text-subtle">※ 감귤 체험 농장은 업체마다 위치가 달라 지역 검색으로 연결됩니다. 예약한 농장명이 정해지면 링크를 바꿔 주세요.</p>
+      <div class="pt-1"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%84%9C%EA%B7%80%ED%8F%AC%20%EA%B0%90%EA%B7%A4%EC%B2%B4%ED%97%98%EB%86%8D%EC%9E%A5" target="_blank" rel="noopener" class="inline-block text-sm font-bold text-sea hover:underline">구글 지도에서 보기 →</a></div>
+    </div></div></div>
+  </article>
+
+  <!-- 08 서귀포층 -->
+  <article class="card bg-white rounded-2xl shadow-sm overflow-hidden" data-cat="sed water">
+    <button class="w-full text-left px-5 py-4 flex items-start gap-3.5">
+      <span class="shrink-0 w-9 h-9 rounded-xl bg-amber-600 text-white grid place-items-center font-extrabold text-sm">08</span>
+      <span class="flex-1">
+        <span class="block font-extrabold">서귀포층 패류 화석층</span>
+        <span class="block text-xs text-subtle mt-0.5">제주에서 가장 오래된 지층 · 화석 · 지하수의 바닥 · 33.24°N 126.55°E</span>
+      </span>
+      <svg class="chev shrink-0 w-5 h-5 mt-1 text-subtle" viewBox="0 0 20 20"><path d="M5.5 7.5 10 12l4.5-4.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+    </button>
+    <div class="card-body"><div class="inner"><div class="px-5 pb-5 space-y-4">
+      <p class="text-[15px] leading-relaxed">
+        &ldquo;화산섬 제주&rdquo;라는 이미지를 깨는 지점입니다.
+        여기 노두는 용암이 아니라 <b>바다에 쌓인 퇴적층</b>이고, 그 안에 <b>조개·산호·완족류 화석</b>이 들어 있습니다.
+        제주에서 <b>가장 오래된 지층</b>이자, 답사 전체에서 <b>유일하게 화석을 직접 관찰할 수 있는 곳</b>입니다.
+      </p>
+      <div class="bg-amber-50 rounded-xl p-4">
+        <p class="text-sm font-extrabold text-amber-900">이 지층이 중요한 두 가지 이유</p>
+        <p class="text-sm mt-1.5 leading-relaxed text-slate-700">
+          <b>첫째, 시간의 기준점입니다.</b> 서귀포층은 약 180만~40만 년 전 얕은 바다에 쌓였습니다.
+          이 위에 용암이 덮였으므로, <b>제주의 화산활동은 이 지층보다 나중</b>입니다.
+          &lsquo;아래가 먼저, 위가 나중&rsquo;이라는 지사학의 기본 원리를 실물로 확인하는 자리입니다.
+        </p>
+        <p class="text-sm mt-2.5 leading-relaxed text-slate-700">
+          <b>둘째, 제주 지하수의 바닥입니다.</b> 서귀포층은 입자가 곱고 치밀해 물을 잘 통과시키지 않습니다.
+          위쪽 현무암을 뚫고 내려온 빗물이 이 층에 막혀 고이면서 <b>기저지하수</b>를 이룹니다.
+          <b>제주 사람들이 마시는 물의 바닥이 바로 이 화석층</b>이라는 연결이 학생에게 강한 인상을 줍니다.
+        </p>
+      </div>
+      <div class="rounded-xl bg-slate-50 p-4">
+        <p class="text-sm font-extrabold">현장 활동 — 지층 상하 판단하기</p>
+        <ul class="mt-2 space-y-1.5 text-sm text-slate-700 leading-relaxed">
+          <li>· <b>연흔</b> — 뾰족한 쪽이 위. 대칭이면 파도, 비대칭이면 한 방향 흐름.</li>
+          <li>· <b>사층리</b> — 경사진 층이 <b>잘려 나간 쪽이 위</b>.</li>
+          <li>· <b>점이층리</b> — 굵은 입자가 아래, 고운 입자가 위.</li>
+          <li>· <b>생흔화석</b> — 굴이 뚫고 내려간 방향이 위에서 아래.</li>
+          <li>· <b>완족류 vs 이매패</b> — 완족류는 <b>껍데기 두 장의 모양이 서로 다르고</b> 각각은 좌우대칭입니다. 이매패(조개)는 두 장이 서로 거울상이고 각각은 비대칭입니다. 대칭축을 그어보게 하면 확실히 구분됩니다.</li>
+        </ul>
+      </div>
+      <div class="deep deep-box rounded-xl p-4">
+        <p class="font-extrabold text-sea-dark text-sm">교사 심화</p>
+        <ul class="mt-2 space-y-1.5 text-sm leading-relaxed text-slate-700">
+          <li>· 서귀포층 패류화석층은 <b>천연기념물</b>로 지정되어 있습니다. <b>화석 채집은 금지</b>됩니다. 사진과 스케치만 가져오게 하고, 이 규정 자체를 &lsquo;지질유산 보전&rsquo; 수업의 소재로 삼으세요.</li>
+          <li>· 화석 군집은 <b>수심이 얕은 온난한 바다</b> 환경을 지시합니다. 산호가 함께 나오는 것이 근거입니다. 당시 이 자리가 바다였다는 것은, 지금 해수면 위에 있는 이 지층이 <b>융기했거나 그 위에 용암이 쌓여 들려 올라갔다</b>는 뜻입니다.</li>
+          <li>· 서귀포층은 지하 깊은 곳까지 넓게 분포하며 제주 지하수 부존 구조의 핵심 요소로 다뤄집니다. 제주 먹는샘물 취수도 이 구조에 의존합니다.</li>
+          <li>· 안전: 해안 노두라 <b>파도와 미끄러운 암반</b>이 위험 요인입니다. 겨울 북서풍이 강한 날에는 접근 시간을 짧게 잡고, 파도에 등을 돌리지 않도록 지도하세요. 2026년 답사에서도 풍랑 때문에 관찰 시간을 줄였습니다.</li>
+        </ul>
+      </div>
+      <div class="rounded-xl border border-slate-200 p-4">
+        <p class="text-sm font-extrabold">학생 발문</p>
+        <ol class="mt-2 space-y-1 text-sm text-slate-700 list-decimal list-inside">
+          <li>화산섬이라는데 왜 여기엔 조개 화석이 있을까?</li>
+          <li>이 지층과 위에 있는 용암 중 어느 쪽이 먼저 만들어졌는가? 근거는?</li>
+          <li>이 지층이 물을 통과시키지 않는다면 제주 사람들의 생활에 어떤 영향을 줄까?</li>
+        </ol>
+      </div>
+    
+      <div class="pt-1"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%84%9C%EA%B7%80%ED%8F%AC%EC%B8%B5%20%ED%8C%A8%EB%A5%98%ED%99%94%EC%84%9D%EC%B8%B5" target="_blank" rel="noopener" class="inline-block text-sm font-bold text-sea hover:underline">구글 지도에서 보기 →</a></div>
+    </div></div></div>
+  </article>
+
+  <!-- 09 천제연 · 주상절리 -->
+  <article class="card bg-white rounded-2xl shadow-sm overflow-hidden" data-cat="water lava">
+    <button class="w-full text-left px-5 py-4 flex items-start gap-3.5">
+      <span class="shrink-0 w-9 h-9 rounded-xl bg-sea text-white grid place-items-center font-extrabold text-sm">09</span>
+      <span class="flex-1">
+        <span class="block font-extrabold">천제연폭포 · 대포주상절리대</span>
+        <span class="block text-xs text-subtle mt-0.5">지하수가 솟는 폭포 · 용암의 냉각 수축 · 33.25°N 126.42°E</span>
+      </span>
+      <svg class="chev shrink-0 w-5 h-5 mt-1 text-subtle" viewBox="0 0 20 20"><path d="M5.5 7.5 10 12l4.5-4.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+    </button>
+    <div class="card-body"><div class="inner"><div class="px-5 pb-5 space-y-4">
+      <p class="text-[15px] leading-relaxed">
+        두 지점을 한 세트로 묶으면 <b>물과 불</b>이라는 대비가 만들어집니다.
+        천제연에서 <b>제주 지하수가 지표로 나오는 순간</b>을 보고,
+        주상절리대에서 <b>용암이 식으며 갈라진 흔적</b>을 봅니다.
+      </p>
+      <div class="bg-cyan-50 rounded-xl p-4">
+        <p class="text-sm font-extrabold text-sea-dark">천제연 제1폭포 — 비가 안 와도 물이 있는 이유</p>
+        <p class="text-sm mt-1.5 leading-relaxed text-slate-700">
+          제주의 하천은 대부분 <b>건천</b>입니다. 비가 오면 잠깐 흐르고 곧 땅속으로 스며듭니다.
+          그런데 천제연 제1폭포 아래에는 늘 물이 고여 있습니다.
+          이곳이 <b>지하수면이 지표와 만나는 지점</b>이기 때문입니다.
+          즉 이 물은 <b>하늘에서 방금 떨어진 물이 아니라 땅에서 나온 물</b>입니다.
+        </p>
+        <p class="text-sm mt-2.5 leading-relaxed text-slate-700">
+          학생에게 이렇게 물어보세요 — <b>&ldquo;오늘 비가 안 왔는데 폭포에 물이 있다. 이 물은 어디서 왔을까?&rdquo;</b>
+          답사 내내 다뤄온 지하수 이야기가 여기서 눈에 보이는 형태로 완결됩니다.
+        </p>
+      </div>
+      <figure class="bg-slate-50 rounded-xl p-4">
+        <svg viewBox="0 0 600 240" class="w-full h-auto" role="img" aria-label="주상절리 형성 모식도">
+          <rect width="600" height="240" fill="#F8FAFC"/>
+          <text x="20" y="24" font-size="13" font-weight="800" fill="#C2410C">주상절리는 왜 육각형에 가까운가</text>
+          <g transform="translate(20,40)">
+            <text x="0" y="12" font-size="11" font-weight="700" fill="#475569">① 용암이 식으며 부피가 줄어듦</text>
+            <rect x="0" y="22" width="150" height="60" fill="#EA580C" opacity=".75"/>
+            <path d="M0 22 L150 22" stroke="#0EA5E9" stroke-width="3"/>
+            <text x="0" y="98" font-size="10" fill="#64748B">표면부터 냉각 시작</text>
+          </g>
+          <g transform="translate(200,40)">
+            <text x="0" y="12" font-size="11" font-weight="700" fill="#475569">② 수축 중심이 생기고 균열 발생</text>
+            <rect x="0" y="22" width="150" height="60" fill="#C2410C" opacity=".7"/>
+            <g stroke="#F8FAFC" stroke-width="1.4" fill="none">
+              <path d="M25 22 L25 82 M50 22 L50 82 M75 22 L75 82 M100 22 L100 82 M125 22 L125 82"/>
+            </g>
+            <text x="0" y="98" font-size="10" fill="#64748B">균열이 안쪽으로 자라 내려감</text>
+          </g>
+          <g transform="translate(400,40)">
+            <text x="0" y="12" font-size="11" font-weight="700" fill="#475569">③ 기둥 모양으로 분리</text>
+            <g fill="#9A3412" stroke="#F8FAFC" stroke-width="1.2">
+              <rect x="4"  y="22" width="22" height="60"/><rect x="28" y="22" width="22" height="60"/>
+              <rect x="52" y="22" width="22" height="60"/><rect x="76" y="22" width="22" height="60"/>
+              <rect x="100" y="22" width="22" height="60"/><rect x="124" y="22" width="22" height="60"/>
+            </g>
+            <text x="0" y="98" font-size="10" fill="#64748B">단면은 5~7각, 평균 6각에 수렴</text>
+          </g>
+          <g transform="translate(150,158)">
+            <g fill="none" stroke="#7C2D12" stroke-width="1.6">
+              <path d="M0 0 l17 -10 l17 10 l0 20 l-17 10 l-17 -10 Z"/>
+              <path d="M34 0 l17 -10 l17 10 l0 20 l-17 10 l-17 -10 Z"/>
+              <path d="M68 0 l17 -10 l17 10 l0 20 l-17 10 l-17 -10 Z"/>
+              <path d="M17 -30 l17 -10 l17 10 l0 20 l-17 10 l-17 -10 Z"/>
+              <path d="M51 -30 l17 -10 l17 10 l0 20 l-17 10 l-17 -10 Z"/>
+            </g>
+            <text x="120" y="4" font-size="11" fill="#475569">육각형이 같은 면적을 <tspan font-weight="700">가장 짧은 경계로</tspan> 채우기 때문</text>
+            <text x="120" y="20" font-size="11" fill="#475569">— 벌집·가뭄에 갈라진 논바닥과 같은 원리</text>
+          </g>
+        </svg>
+        <figcaption class="text-[11px] text-subtle mt-2">그림 6. 주상절리 형성. 대포주상절리대는 천연기념물로 지정되어 있습니다.</figcaption>
+      </figure>
+      <div class="deep deep-box rounded-xl p-4">
+        <p class="font-extrabold text-sea-dark text-sm">교사 심화</p>
+        <ul class="mt-2 space-y-1.5 text-sm leading-relaxed text-slate-700">
+          <li>· 기둥의 <b>굵기는 냉각 속도</b>에 반비례합니다. 빨리 식으면 가늘고 촘촘한 기둥, 천천히 식으면 굵은 기둥. 한 노두 안에서 굵기가 다른 구간을 찾아 &ldquo;여기는 왜 더 가늘까&rdquo;를 묻는 활동이 가능합니다.</li>
+          <li>· 절리면에 발달하는 <b>깃털 구조</b>는 균열이 한 번에 쭉 간 것이 아니라 <b>단계적으로 전진</b>했음을 보여줍니다. 균열 성장의 기록입니다.</li>
+          <li>· 제주 지하수는 <b>기저지하수 · 준기저지하수 · 부유지하수</b>로 구분됩니다. 천제연은 이 구조가 지표로 드러난 지점이고, 수월봉의 &lsquo;녹고의 눈물&rsquo;은 부유지하수 사례입니다(→ 05번과 연결).</li>
+          <li>· 국내 비교: 광주 무등산 서석대·입석대, 경주 양남 주상절리(부채꼴 배열)가 대표적입니다. <b>같은 구조가 다른 암석·다른 시대에 반복</b>된다는 점이 &lsquo;물리적 원리는 보편적&rsquo;임을 보여줍니다.</li>
+          <li>· 전문가 초청 강의를 붙일 수 있다면 효과가 큽니다. 2026년 답사에서는 제주 자연유산 연구자를 초청해 현장 강의를 진행했습니다 — <b>사전 문의로 가능 여부를 확인</b>해 보세요.</li>
+        </ul>
+      </div>
+    
+      <div class="pt-1"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%B2%9C%EC%A0%9C%EC%97%B0%ED%8F%AD%ED%8F%AC" target="_blank" rel="noopener" class="inline-block text-sm font-bold text-sea hover:underline">천제연폭포 →</a> &nbsp;·&nbsp; <a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%A0%9C%EC%A3%BC%20%EC%A4%91%EB%AC%B8%20%EB%8C%80%ED%8F%AC%ED%95%B4%EC%95%88%20%EC%A3%BC%EC%83%81%EC%A0%88%EB%A6%AC%EB%8C%80" target="_blank" rel="noopener" class="inline-block text-sm font-bold text-sea hover:underline">대포주상절리대 →</a></div>
+    </div></div></div>
+  </article>
+
+  <!-- 10 아쿠아플라넷 -->
+  <article class="card bg-white rounded-2xl shadow-sm overflow-hidden" data-cat="career eco">
+    <button class="w-full text-left px-5 py-4 flex items-start gap-3.5">
+      <span class="shrink-0 w-9 h-9 rounded-xl bg-violet-600 text-white grid place-items-center font-extrabold text-sm">10</span>
+      <span class="flex-1">
+        <span class="block font-extrabold">아쿠아플라넷 제주</span>
+        <span class="block text-xs text-subtle mt-0.5">진로 연계 · 아쿠아리스트 인터뷰 · 수조별 수중환경 · 33.44°N 126.93°E</span>
+      </span>
+      <svg class="chev shrink-0 w-5 h-5 mt-1 text-subtle" viewBox="0 0 20 20"><path d="M5.5 7.5 10 12l4.5-4.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+    </button>
+    <div class="card-body"><div class="inner"><div class="px-5 pb-5 space-y-4">
+      <p class="text-[15px] leading-relaxed">
+        아쿠아리스트를 직접 만나 인터뷰하고, 수조를 함께 돌며 설명을 듣는 프로그램입니다.
+        <b>자유 관람으로만 끝내면 절반만 쓰는 것</b>입니다. 인터뷰를 앞에 두고, 관람을 확인 과정으로 배치하세요.
+      </p>
+      <div class="bg-violet-50 rounded-xl p-4">
+        <p class="text-sm font-extrabold text-violet-900">인터뷰 질문 설계</p>
+        <p class="text-sm mt-1.5 leading-relaxed text-slate-700">
+          &ldquo;어떻게 되나요&rdquo; 같은 막연한 질문은 뻔한 답을 부릅니다.
+          <b>구체적이고 관찰에 근거한 질문</b>으로 준비시키세요.
+        </p>
+        <ul class="mt-2 space-y-1.5 text-sm text-slate-700 leading-relaxed">
+          <li>· 수조마다 수온·염분·조명이 다른데, 어떤 기준으로 정하나요?</li>
+          <li>· 아픈 개체는 어떻게 알아채고 어떻게 치료하나요?</li>
+          <li>· 하루 업무를 시간 순서대로 알려주세요. 가장 힘든 일은 무엇인가요?</li>
+          <li>· 이 일을 하려면 어떤 전공·자격·경험이 필요한가요? 잠수 자격은 필수인가요?</li>
+          <li>· 수족관 사육이 동물복지 측면에서 비판받기도 하는데, 현장에서는 어떻게 생각하나요?</li>
+        </ul>
+      </div>
+      <div class="deep deep-box rounded-xl p-4">
+        <p class="font-extrabold text-sea-dark text-sm">교사 심화 · 지질 답사와 잇는 법</p>
+        <ul class="mt-2 space-y-1.5 text-sm leading-relaxed text-slate-700">
+          <li>· 제주 바다에는 <b>난류의 영향</b>으로 아열대성 생물이 서식합니다. 비양도·김녕 조간대에서 본 생물과 수조 속 생물을 <b>같은 바다인데 왜 다른가</b>로 연결하면, 조간대(변동이 극심)와 조하대(안정) 환경 차이를 다룰 수 있습니다.</li>
+          <li>· 해안에서 발견되는 <b>표류물(코코넛·해양 쓰레기)</b>은 해류를 보여주는 실물 증거입니다. 아쿠아리움 방문과 묶어 &lsquo;바다는 연결되어 있다&rsquo;를 다루면 해양 쓰레기 문제로 자연스럽게 확장됩니다.</li>
+          <li>· 어류 관찰 팁: 붉은살 생선(고등어·참치)은 지속 유영을 위해 <b>미오글로빈이 많아</b> 근육이 붉습니다. 흰살 생선은 순간 가속에 특화되어 있습니다. 식당에서 생선을 볼 때 이어서 설명하면 &lsquo;생물학이 밥상 위에 있다&rsquo;는 감각이 생깁니다. 생선 머리의 <b>이석</b>은 나이테처럼 연령을 알려줍니다.</li>
+        </ul>
+      </div>
+    
+      <div class="pt-1"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%95%84%EC%BF%A0%EC%95%84%ED%94%8C%EB%9D%BC%EB%84%B7%20%EC%A0%9C%EC%A3%BC" target="_blank" rel="noopener" class="inline-block text-sm font-bold text-sea hover:underline">구글 지도에서 보기 →</a></div>
+    </div></div></div>
+  </article>
+
+  <!-- 11 성산일출봉 -->
+  <article class="card bg-white rounded-2xl shadow-sm overflow-hidden" data-cat="hydro sed">
+    <button class="w-full text-left px-5 py-4 flex items-start gap-3.5">
+      <span class="shrink-0 w-9 h-9 rounded-xl bg-tuff text-white grid place-items-center font-extrabold text-sm">11</span>
+      <span class="flex-1">
+        <span class="block font-extrabold">성산일출봉</span>
+        <span class="block text-xs text-subtle mt-0.5">응회구의 세계적 표준 · 약 6,000년 전 · 육계사주 · 33.46°N 126.94°E</span>
+      </span>
+      <svg class="chev shrink-0 w-5 h-5 mt-1 text-subtle" viewBox="0 0 20 20"><path d="M5.5 7.5 10 12l4.5-4.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+    </button>
+    <div class="card-body"><div class="inner"><div class="px-5 pb-5 space-y-4">
+      <figure class="rounded-xl overflow-hidden">
+        <img class="ph w-full block" style="aspect-ratio:16/9;object-fit:cover" loading="lazy"
+             src="https://commons.wikimedia.org/wiki/Special:FilePath/Jeju_Seongsan_Ilchulbong.jpg?width=1000"
+             data-full="https://commons.wikimedia.org/wiki/Special:FilePath/Jeju_Seongsan_Ilchulbong.jpg?width=1600"
+             alt="성산일출봉"
+             onerror="var f=this.closest('figure'); if(f) f.style.display='none';">
+        <figcaption class="text-[11px] text-subtle mt-1.5 leading-relaxed">
+          성산일출봉. 바다에서 솟은 응회구로, 정상에 큰 분화구가 남아 있습니다.<br>
+          사진 <a href="https://commons.wikimedia.org/wiki/File:Jeju_Seongsan_Ilchulbong.jpg" target="_blank" rel="noopener" class="underline">Namwon030</a> ·
+          <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener" class="underline">CC BY-SA 4.0</a> · 위키미디어 공용
+        </figcaption>
+      </figure>
+      <p class="text-[15px] leading-relaxed">
+        수성화산체의 분출과 형성 과정을 이해할 수 있는 <b>세계적 사례</b>로 인정받아
+        천연기념물이자 <b>유네스코 세계자연유산</b>으로 등재되어 있습니다.
+        약 6,000년 전, 이미 사람이 제주에 살던 시기에 <b>얕은 바다에서</b> 분출했습니다.
+      </p>
+      <div class="bg-amber-50 rounded-xl p-4">
+        <p class="text-sm font-extrabold text-amber-900">현무암질 마그마가 왜 폭발했나</p>
+        <p class="text-sm mt-1.5 leading-relaxed text-slate-700">
+          현무암질 마그마는 원래 <b>점성이 낮아 조용히 흘러나오는</b> 성질입니다.
+          하와이 용암이 강처럼 흐르는 것이 그 모습입니다.
+          그런데 이 마그마가 <b>바닷물이나 지하수를 만나면</b> 이야기가 달라집니다.
+          물이 순식간에 수증기로 변하며 부피가 크게 팽창해 마그마를 잘게 부수고,
+          결과적으로 격렬한 폭발이 일어납니다. 이것이 <b>수성화산활동</b>입니다.
+        </p>
+        <p class="text-sm mt-2.5 leading-relaxed text-slate-700">
+          <b>같은 마그마라도 만나는 환경이 결과를 바꾼다</b> — 이 한 문장이 성산일출봉·수월봉·송악산 세 지점을 관통합니다.
+        </p>
+      </div>
+      <div class="rounded-xl bg-slate-50 p-4">
+        <p class="text-sm font-extrabold">남쪽 해안에서 관찰할 것 (정상 등반보다 유용)</p>
+        <ul class="mt-2 space-y-1.5 text-sm text-slate-700 leading-relaxed">
+          <li>· <b>층서</b> — 절벽면에 성질이 다른 층이 겹쳐 있습니다. 여러 차례에 걸친 분출의 기록입니다. 층 사이 경계면을 찾게 하세요.</li>
+          <li>· <b>응회구의 형태</b> — 경사가 가파르고 좁습니다. 완만하고 넓은 수월봉(응회환)과 반드시 비교하세요.</li>
+          <li>· <b>육계사주</b> — 성산일출봉은 원래 <b>섬</b>이었습니다. 파도가 나른 모래가 쌓여 본섬과 이어지면서 육지가 되었습니다. 지금 걷는 그 길이 육계사주입니다.</li>
+        </ul>
+      </div>
+      <figure class="bg-slate-50 rounded-xl p-4">
+        <svg viewBox="0 0 600 200" class="w-full h-auto" role="img" aria-label="육계사주 형성 모식도">
+          <rect width="600" height="200" fill="#F8FAFC"/>
+          <g transform="translate(10,20)">
+            <text x="0" y="10" font-size="11.5" font-weight="700" fill="#475569">① 분출 직후 — 바다에 떠 있는 섬</text>
+            <rect x="0" y="20" width="170" height="90" fill="#7DD3FC"/>
+            <path d="M0 100 q40 -14 90 0 L90 110 L0 110 Z" fill="#E7E5D8"/>
+            <path d="M130 60 q22 -34 42 0 Z" fill="#B45309"/>
+            <text x="0" y="130" font-size="10" fill="#64748B">본섬(왼쪽) · 화산체(오른쪽)</text>
+          </g>
+          <g transform="translate(215,20)">
+            <text x="0" y="10" font-size="11.5" font-weight="700" fill="#475569">② 파도가 모래를 나름</text>
+            <rect x="0" y="20" width="170" height="90" fill="#7DD3FC"/>
+            <path d="M0 100 q40 -14 90 0 L90 110 L0 110 Z" fill="#E7E5D8"/>
+            <path d="M130 60 q22 -34 42 0 Z" fill="#B45309"/>
+            <g stroke="#0369A1" stroke-width="1.6" fill="none">
+              <path d="M96 96 q16 -10 30 0"/><path d="M96 86 q16 -10 30 0"/>
+            </g>
+            <path d="M92 104 L128 104" stroke="#FDE68A" stroke-width="5"/>
+            <text x="0" y="130" font-size="10" fill="#64748B">화산체가 파도를 막아 그 뒤에 모래가 쌓임</text>
+          </g>
+          <g transform="translate(420,20)">
+            <text x="0" y="10" font-size="11.5" font-weight="700" fill="#475569">③ 육계사주 완성</text>
+            <rect x="0" y="20" width="170" height="90" fill="#7DD3FC"/>
+            <path d="M0 100 q40 -14 90 0 L90 110 L0 110 Z" fill="#E7E5D8"/>
+            <path d="M130 60 q22 -34 42 0 Z" fill="#B45309"/>
+            <path d="M88 100 L132 100 L132 110 L88 110 Z" fill="#FDE68A"/>
+            <text x="0" y="130" font-size="10" fill="#64748B">섬이 육지와 연결됨</text>
+          </g>
+          <text x="14" y="188" font-size="11.5" font-weight="700" fill="#1F2937">지금 주차장에서 매표소까지 걷는 평지가 바로 이 모래 다리입니다.</text>
+        </svg>
+        <figcaption class="text-[11px] text-subtle mt-2">그림 7. 육계사주(tombolo) 형성. &lsquo;걸어서 건너는 모래 다리&rsquo;라는 관점으로 보게 하세요.</figcaption>
+      </figure>
+      <div class="deep deep-box rounded-xl p-4">
+        <p class="font-extrabold text-sea-dark text-sm">교사 심화</p>
+        <ul class="mt-2 space-y-1.5 text-sm leading-relaxed text-slate-700">
+          <li>· <b>응회구 vs 응회환</b>: 응회구는 화구 주변에 급경사로 높이 쌓이고, 응회환은 완경사로 넓게 퍼집니다. 차이를 만드는 것은 <b>물과 마그마의 비율, 분출 깊이, 화쇄물의 함수량</b>입니다. 습한 응집성 화산재가 쌓이면 응회구, 건조하고 팽창성 큰 surge가 우세하면 응회환에 가깝습니다.</li>
+          <li>· 연대는 자료마다 <b>5,000년~7,000년</b>으로 폭이 있습니다. 제주도 세계유산본부의 오름 연대측정에서는 약 6,000년, 안웅산(2016)에서는 6~7 ka 이후로 보고되었습니다. <b>&ldquo;교과서 숫자는 확정값이 아니라 현재의 최선값&rdquo;</b>이라는 점을 알려주기 좋은 사례입니다.</li>
+          <li>· 정상 등반은 왕복 1시간 안팎이며 계단이 가파릅니다. <b>지질 관찰은 오히려 남쪽 해안에서 더 잘 됩니다.</b> 시간이 부족하면 정상보다 해안 노두를 택하는 편이 학습 효과가 큽니다.</li>
+          <li>· 성산 일대는 태풍·풍랑 피해가 잦습니다. 방파제와 해안 구조물을 함께 보면 <b>자연재해 대응</b> 주제로 확장할 수 있고, 3일차 국가태풍센터 방문과 이어집니다.</li>
+        </ul>
+      </div>
+      <div class="rounded-xl border border-slate-200 p-4">
+        <p class="text-sm font-extrabold">학생 발문</p>
+        <ol class="mt-2 space-y-1 text-sm text-slate-700 list-decimal list-inside">
+          <li>하와이 화산은 용암이 흐르는데 여기는 왜 폭발했을까?</li>
+          <li>절벽에 층이 여러 개다. 이것은 몇 번의 사건을 뜻하는가?</li>
+          <li>수월봉과 성산일출봉은 둘 다 물이 관여한 화산인데 왜 모양이 다를까?</li>
+        </ol>
+      </div>
+    
+      <div class="pt-1"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EB%B4%89" target="_blank" rel="noopener" class="inline-block text-sm font-bold text-sea hover:underline">구글 지도에서 보기 →</a> &nbsp;·&nbsp; <a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EB%B4%89%20%EB%82%A8%EC%AA%BD%20%ED%95%B4%EC%95%88" target="_blank" rel="noopener" class="inline-block text-sm font-bold text-sea hover:underline">남쪽 해안 관찰지점 →</a></div>
+    </div></div></div>
+  </article>
+
+  <!-- 12 김녕 해안 -->
+  <article class="card bg-white rounded-2xl shadow-sm overflow-hidden" data-cat="lava eco">
+    <button class="w-full text-left px-5 py-4 flex items-start gap-3.5">
+      <span class="shrink-0 w-9 h-9 rounded-xl bg-lava text-white grid place-items-center font-extrabold text-sm">12</span>
+      <span class="flex-1">
+        <span class="block font-extrabold">김녕 해안</span>
+        <span class="block text-xs text-subtle mt-0.5">투물러스와 밧줄구조 · 하얀 패사 해변 · 조간대 생물 · 33.56°N 126.75°E</span>
+      </span>
+      <svg class="chev shrink-0 w-5 h-5 mt-1 text-subtle" viewBox="0 0 20 20"><path d="M5.5 7.5 10 12l4.5-4.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+    </button>
+    <div class="card-body"><div class="inner"><div class="px-5 pb-5 space-y-4">
+      <p class="text-[15px] leading-relaxed">
+        <b>하얀 모래와 검은 용암이 맞닿아 있는</b> 대비가 강렬한 해안입니다.
+        용암 지형과 조간대 생태를 한자리에서 다룰 수 있어 답사 마무리 지점으로 좋습니다.
+      </p>
+      <div class="bg-orange-50 rounded-xl p-4">
+        <p class="text-sm font-extrabold text-lava-dark">투물러스 — 용암이 부풀어 오른 자리</p>
+        <p class="text-sm mt-1.5 leading-relaxed text-slate-700">
+          파호이호이 용암이 흐를 때 <b>표면은 이미 굳었는데 안쪽으로 뜨거운 용암이 계속 밀려 들어오면</b>,
+          굳은 껍질이 위로 밀려 올라가며 언덕처럼 부풉니다. 이것이 투물러스입니다.
+          꼭대기가 <b>갈라져 벌어진 틈</b>이 있으면 확실한 증거입니다 — 부풀다가 껍질이 터진 자국이니까요.
+        </p>
+        <p class="text-sm mt-2.5 leading-relaxed text-slate-700">
+          바로 옆에서 <b>밧줄구조</b>도 확인하세요.
+          표면 껍질이 아래 흐름에 끌려 주름진 것으로, 주름이 휘어진 방향이 <b>흐름 방향</b>을 알려줍니다.
+          몇 걸음 안에서 &ldquo;용암이 어느 쪽으로 흘렀는가&rdquo;를 학생이 스스로 답할 수 있습니다.
+        </p>
+      </div>
+      <div class="rounded-xl bg-slate-50 p-4">
+        <p class="text-sm font-extrabold">조간대 생물 관찰 — 방형구 활동 제안</p>
+        <p class="text-sm mt-1.5 leading-relaxed text-slate-700">
+          말미잘, 보말, 소라게, 군부, 군소, 새우, 파래 등이 용암 절리 틈과 조수웅덩이에 삽니다.
+          <b>50cm 방형구</b>를 물가에서 뭍 쪽으로 3~4개 배치해 종류와 개체수를 세면
+          <b>대상분포(zonation)</b>가 데이터로 나옵니다.
+        </p>
+        <ul class="mt-2 space-y-1.5 text-sm text-slate-700 leading-relaxed">
+          <li>· 물가에 가까울수록 종 수가 많고, 뭍 쪽일수록 <b>건조에 견디는 종</b>만 남습니다.</li>
+          <li>· 관찰 후에는 <b>뒤집은 돌을 반드시 원래대로</b> 돌려놓게 하세요. 생물 채집은 하지 않습니다.</li>
+          <li>· 겨울 조간대는 미끄럽고 수온이 낮습니다. 장화·여벌 양말이 있으면 활동의 질이 크게 올라갑니다.</li>
+        </ul>
+      </div>
+      <div class="deep deep-box rounded-xl p-4">
+        <p class="font-extrabold text-sea-dark text-sm">교사 심화</p>
+        <ul class="mt-2 space-y-1.5 text-sm leading-relaxed text-slate-700">
+          <li>· 김녕 백사장의 하얀 모래는 <b>패각·석회조류 기원의 탄산염 모래</b>입니다. 협재와 같은 성격이며 3번 카드의 위종유동 설명과 직결됩니다. <b>묽은 염산 한 방울로 발포 반응</b>을 확인시키면 결정적입니다(현무암 조각과 대조 실험).</li>
+          <li>· 김녕 일대는 <b>거문오름 용암동굴계</b>의 하류부에 해당합니다. 만장굴·김녕굴이 가까이 있어, 용암이 바다까지 도달한 경로 위에 서 있는 셈입니다.</li>
+          <li>· 조수 시각을 미리 확인하세요. <b>간조 전후 1~2시간</b>이 관찰 최적입니다. 만조 때는 조간대가 물에 잠겨 활동 자체가 불가능합니다. 일정을 짤 때 이 지점만은 <b>시각을 조수에 맞춰야</b> 합니다.</li>
+          <li>· 겨울 북서계절풍이 정면으로 들어오는 북쪽 해안입니다. 체감온도가 크게 떨어지므로 활동 시간을 40분 이내로 계획하는 편이 안전합니다.</li>
+        </ul>
+      </div>
+    
+      <div class="pt-1"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EA%B9%80%EB%85%95%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5" target="_blank" rel="noopener" class="inline-block text-sm font-bold text-sea hover:underline">구글 지도에서 보기 →</a> &nbsp;·&nbsp; <a href="https://www.google.com/maps/search/?api=1&amp;query=%EA%B9%80%EB%85%95%20%EC%84%B1%EC%84%B8%EA%B8%B0%ED%95%B4%EB%B3%80" target="_blank" rel="noopener" class="inline-block text-sm font-bold text-sea hover:underline">김녕 용암 해안 →</a></div>
+    </div></div></div>
+  </article>
+
+  <!-- 13 송악산 -->
+  <article class="card bg-white rounded-2xl shadow-sm overflow-hidden" data-cat="hydro sed">
+    <button class="w-full text-left px-5 py-4 flex items-start gap-3.5">
+      <span class="shrink-0 w-9 h-9 rounded-xl bg-tuff text-white grid place-items-center font-extrabold text-sm">13</span>
+      <span class="flex-1">
+        <span class="block font-extrabold">송악산</span>
+        <span class="block text-xs text-subtle mt-0.5">맨틀 포획암 · 부가화산력 · 이중화산체 · 약 3,700년 전 · 33.20°N 126.29°E</span>
+      </span>
+      <svg class="chev shrink-0 w-5 h-5 mt-1 text-subtle" viewBox="0 0 20 20"><path d="M5.5 7.5 10 12l4.5-4.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+    </button>
+    <div class="card-body"><div class="inner"><div class="px-5 pb-5 space-y-4">
+      <p class="text-[15px] leading-relaxed">
+        답사의 <b>마지막 지점이자 절정</b>입니다. 세 가지가 한자리에 있습니다 —
+        <b>지구 내부에서 온 돌, 물이 만든 화산재, 그리고 한 화산체 안의 두 화산.</b>
+        게다가 <b>현재까지 확인된 제주에서 가장 젊은 대형 분화</b>입니다.
+      </p>
+      <div class="bg-amber-50 rounded-xl p-4">
+        <p class="text-sm font-extrabold text-amber-900">① 맨틀 포획암 — 학생이 맨틀을 만지는 순간</p>
+        <p class="text-sm mt-1.5 leading-relaxed text-slate-700">
+          주차장 주변 현무암 속에 <b>연둣빛~올리브색 알갱이 덩어리</b>가 박혀 있습니다.
+          감람석이 주성분인 <b>감람암</b>으로, <b>지하 수십 km의 맨틀에서 마그마가 통째로 뜯어 올라온 조각</b>입니다.
+          녹지 않고 그대로 올라왔다는 것은 <b>마그마가 매우 빠르게 상승했다</b>는 뜻입니다.
+        </p>
+        <p class="text-sm mt-2.5 leading-relaxed text-slate-700">
+          학생에게 이렇게 말해 주세요 — <b>&ldquo;지금 보고 있는 이 초록 알갱이는 지구 속 수십 km 아래에서 올라온 것이다.&rdquo;</b>
+          지구 내부 구조 단원이 그림에서 실물로 바뀌는 순간입니다.
+        </p>
+      </div>
+      <div class="bg-amber-50 rounded-xl p-4">
+        <p class="text-sm font-extrabold text-amber-900">② 부가화산력 — 물방울 속에서 자란 화산재 알갱이</p>
+        <p class="text-sm mt-1.5 leading-relaxed text-slate-700">
+          단면이 <b>동심원 껍질처럼 겹겹이 싸인 작은 구슬</b>입니다.
+          수증기가 많은 분출 기둥 안에서 <b>물방울을 핵으로 화산재가 눈덩이처럼 달라붙어</b> 만들어집니다.
+          우박이 자라는 원리와 같습니다.
+          <b>부가화산력이 있다 = 분출에 물이 많이 관여했다</b>는 직접 증거이므로, 수성화산 판정의 결정적 단서입니다.
+        </p>
+      </div>
+      <figure class="bg-slate-50 rounded-xl p-4">
+        <svg viewBox="0 0 600 230" class="w-full h-auto" role="img" aria-label="이중화산체 단면 모식도">
+          <rect width="600" height="230" fill="#F8FAFC"/>
+          <text x="20" y="24" font-size="13" font-weight="800" fill="#B45309">③ 이중화산체 — 한 화산 안에 또 하나의 화산</text>
+          <path d="M40 170 Q180 96 320 170 Z" fill="#FDE68A" stroke="#D97706" stroke-width="1.4"/>
+          <path d="M320 170 Q460 96 560 170 Z" fill="#FDE68A" stroke="#D97706" stroke-width="1.4"/>
+          <g stroke="#D97706" stroke-width="0.9" fill="none" opacity=".7">
+            <path d="M60 168 Q180 108 300 168"/><path d="M80 168 Q180 120 288 168"/>
+            <path d="M340 168 Q460 108 542 168"/><path d="M360 168 Q460 120 528 168"/>
+          </g>
+          <path d="M244 170 Q300 92 356 170 Z" fill="#7C2D12"/>
+          <path d="M286 108 q14 -8 28 0 q-8 12 -28 0 Z" fill="#0B1220"/>
+          <g fill="#57534E">
+            <circle cx="272" cy="146" r="3"/><circle cx="290" cy="132" r="2.6"/><circle cx="316" cy="140" r="3"/><circle cx="330" cy="156" r="2.6"/>
+          </g>
+          <rect x="20" y="170" width="560" height="30" fill="#94A3B8"/>
+          <text x="52" y="132" font-size="11.5" font-weight="800" fill="#92400E">1단계 · 응회환</text>
+          <text x="40" y="148" font-size="10" fill="#B45309">바닷물과 만나 폭발 → 화산재가 넓게 퇴적</text>
+          <text x="396" y="132" font-size="11.5" font-weight="800" fill="#92400E">(같은 층이 반대편에도 이어짐)</text>
+          <text x="248" y="86" font-size="11.5" font-weight="800" fill="#7C2D12">2단계 · 분석구</text>
+          <text x="196" y="72" font-size="10" fill="#92400E">물이 다 마른 뒤 마그마성 분출 → 스코리아가 쌓임</text>
+          <text x="20" y="220" font-size="11.5" font-weight="700" fill="#1F2937">읽는 법: 바깥쪽 노란 층이 먼저, 가운데 붉은 언덕이 나중 — 아래에서 위로 시간이 흐릅니다.</text>
+        </svg>
+        <figcaption class="text-[11px] text-subtle mt-2">그림 8. 송악산 이중화산체. 정상에서 발밑 지층과 주변 지형을 함께 보면 순서가 보입니다.</figcaption>
+      </figure>
+      <div class="deep deep-box rounded-xl p-4">
+        <p class="font-extrabold text-sea-dark text-sm">교사 심화 · 답사를 매듭짓는 미해결 문제</p>
+        <ul class="mt-2 space-y-1.5 text-sm leading-relaxed text-slate-700">
+          <li>· <b>고려사에 기록된 1002년·1007년 탐라 화산 분출은 어느 화산인가?</b> 오랫동안 비양도로 추정되었으나, 안웅산(2016, 암석학회지 25권 1호)의 연대 측정 결과 비양도는 최소 4,500년 전 이전, 성산일출봉은 6~7 ka 이후, <b>송악산은 최소 3,800년 전 이후</b>로 나타났습니다.</li>
+          <li>· 같은 연구는 두 기록을 <b>하나의 화산에서 일어난 일련의 사건</b>으로 재해석하고, 수성화산활동과 마그마성 활동을 모두 가진 상당한 규모의 화산이라는 기록 서술에 근거해 <b>송악산</b>을 유력 후보로 제시했습니다. 눈앞의 이중화산체가 바로 그 &lsquo;두 종류의 활동&rsquo;입니다.</li>
+          <li>· 다만 <b>연대와 문헌 사이의 간극은 아직 메워지지 않았습니다.</b> 이 미해결 상태를 그대로 학생에게 제시하세요. &ldquo;정답을 알려주는 답사&rdquo;가 아니라 <b>&ldquo;학계가 지금 무엇을 모르는지 아는 답사&rdquo;</b>로 마무리되는 것이 이 코스의 가장 좋은 끝맺음입니다.</li>
+          <li>· 인근 <b>하모리층</b>에서는 선사시대 사람 발자국 화석이 발견되었습니다. 송악산 분출 이후 쌓인 지층으로, <b>사람과 화산이 같은 시간대에 있었다</b>는 증거입니다.</li>
+          <li>· 송악산 해안에도 <b>일제 동굴진지</b>가 있습니다(수월봉과 동일 맥락). 무른 화산재층이라 굴착이 쉬웠다는 점에서 지질과 역사가 만납니다.</li>
+          <li>· 탐방로 일부는 <b>자연휴식년제로 통제</b>되는 구간이 있습니다. 방문 전 개방 여부를 반드시 확인하세요.</li>
+        </ul>
+      </div>
+      <div class="rounded-xl border border-slate-200 p-4">
+        <p class="text-sm font-extrabold">학생 발문 (답사 마무리용)</p>
+        <ol class="mt-2 space-y-1 text-sm text-slate-700 list-decimal list-inside">
+          <li>이 초록색 알갱이는 어디에서 왔을까? 어떻게 여기까지 올라왔을까?</li>
+          <li>한 화산체 안에 성질이 다른 두 화산이 있다. 어느 쪽이 먼저인가? 근거는?</li>
+          <li>천 년 전 기록 속 화산은 어디일까? 무엇을 더 조사하면 알 수 있을까?</li>
+          <li>5일 동안 본 것 중 &lsquo;물&rsquo;이 등장한 장면을 모두 떠올려 보라. 물은 제주에서 어떤 역할을 했는가?</li>
+        </ol>
+      </div>
+    
+      <div class="pt-1"><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%86%A1%EC%95%85%EC%82%B0" target="_blank" rel="noopener" class="inline-block text-sm font-bold text-sea hover:underline">구글 지도에서 보기 →</a> &nbsp;·&nbsp; <a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%86%A1%EC%95%85%EC%82%B0%20%EC%A3%BC%EC%B0%A8%EC%9E%A5" target="_blank" rel="noopener" class="inline-block text-sm font-bold text-sea hover:underline">송악산 주차장 →</a></div>
+    </div></div></div>
+  </article>
+
+  </div>
+</section>
+
+
+<!-- ===================== 일차별 일정 ===================== -->
+<section id="log" class="pt-14">
+  <h2 class="text-2xl font-extrabold">일차별 일정</h2>
+  <p class="mt-2 text-sm text-subtle leading-relaxed">4박 5일 동선과 지점별 활동 구성입니다. 차기 일정 설계의 기준선으로 쓰세요.</p>
+
+  <div class="mt-4 flex flex-wrap gap-2 noprint" id="dayFilters">
+    <button class="daychip active px-3 py-1.5 rounded-full border border-slate-300 text-xs font-bold bg-white" data-d="all">전체</button>
+    <button class="daychip px-3 py-1.5 rounded-full border border-slate-300 text-xs font-bold bg-white" data-d="1">1일차</button>
+    <button class="daychip px-3 py-1.5 rounded-full border border-slate-300 text-xs font-bold bg-white" data-d="2">2일차</button>
+    <button class="daychip px-3 py-1.5 rounded-full border border-slate-300 text-xs font-bold bg-white" data-d="3">3일차</button>
+    <button class="daychip px-3 py-1.5 rounded-full border border-slate-300 text-xs font-bold bg-white" data-d="4">4일차</button>
+    <button class="daychip px-3 py-1.5 rounded-full border border-slate-300 text-xs font-bold bg-white" data-d="5">5일차</button>
+  </div>
+  <div id="logList" class="mt-5 space-y-3"></div>
+</section>
+
+<!-- ===================== 참고 자료 ===================== -->
+<section id="refs" class="pt-14">
+  <h2 class="text-2xl font-extrabold">참고 자료</h2>
+  <p class="mt-2 text-sm text-subtle">사전 학습과 학생 발표 준비에 바로 쓸 수 있는 원자료입니다.</p>
+
+  <div class="mt-5 grid sm:grid-cols-2 gap-3.5">
+    <div class="bg-white rounded-2xl shadow-sm p-5">
+      <p class="font-extrabold text-sea">지질공원 공식 자료</p>
+      <ul class="mt-2.5 space-y-2 text-sm leading-relaxed">
+        <li>· <a class="text-sea-dark font-semibold hover:underline" target="_blank" rel="noopener" href="https://www.jeju.go.kr/geopark/park/jejuintro/volcanic.htm">제주 화산섬의 형성과정 (제주도세계지질공원)</a> — 연대·형성사 원문. <b>교사 사전학습 1순위</b></li>
+        <li>· <a class="text-sea-dark font-semibold hover:underline" target="_blank" rel="noopener" href="https://www.jeju.go.kr/geopark/index.htm">제주도세계지질공원 공식 누리집</a> — 지질명소 안내, <b>지질해설사 해설 신청</b></li>
+        <li>· <a class="text-sea-dark font-semibold hover:underline" target="_blank" rel="noopener" href="https://digital.khs.go.kr/heri/heriDetail.do?ctptUid=13915006278902013516&amp;ctptNo=1363905130000">제주 수월봉 화산쇄설층 (국가유산 디지털서비스)</a> — 화쇄난류 노두의 학술적 가치 설명</li>
+        <li>· <a class="text-sea-dark font-semibold hover:underline" target="_blank" rel="noopener" href="https://m.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500182">만장굴 · 용암동굴 안내 (비짓제주)</a> — 용암동굴 생성물 용어 정리</li>
+      </ul>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-sm p-5">
+      <p class="font-extrabold text-sea">학술 · 연대 자료</p>
+      <ul class="mt-2.5 space-y-2 text-sm leading-relaxed">
+        <li>· <a class="text-sea-dark font-semibold hover:underline" target="_blank" rel="noopener" href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002096999">안웅산(2016), 고문헌에 기록된 제주도 최후기 화산활동에 관한 연구</a> — 송악산·비양도·성산일출봉 연대, 1002/1007년 기록 재해석. <b>답사의 핵심 논쟁 원문</b></li>
+        <li>· <a class="text-sea-dark font-semibold hover:underline" target="_blank" rel="noopener" href="https://news.nate.com/view/20260318n18219">오름 90개 분출 연대 측정 결과 (2026)</a> — 군산오름 91.7만년 ~ 돌오름 2천년. 지점별 나이 확인용</li>
+        <li>· <a class="text-sea-dark font-semibold hover:underline" target="_blank" rel="noopener" href="https://encykorea.aks.ac.kr/Article/E0047331">성산일출봉 (한국민족문화대백과사전)</a> — 규모·지정 현황·명칭 유래</li>
+        <li>· <a class="text-sea-dark font-semibold hover:underline" target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Geomunoreum_Lava_Tube_System">거문오름 용암동굴계 (영문 위키백과)</a> — 동굴 목록과 형성 시기</li>
+        <li>· <a class="text-sea-dark font-semibold hover:underline" target="_blank" rel="noopener" href="https://www.mindat.org/loc-245624.html">Mindat — 제주 지질 지점 기재</a></li>
+      </ul>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-sm p-5">
+      <p class="font-extrabold text-sea">진로 연계 기관</p>
+      <ul class="mt-2.5 space-y-2 text-sm leading-relaxed">
+        <li>· <a class="text-sea-dark font-semibold hover:underline" target="_blank" rel="noopener" href="https://www.kma.go.kr/">기상청</a> — 국가태풍센터 상위 기관. 견학은 <b>사전 전화 신청 필수</b></li>
+        <li>· <a class="text-sea-dark font-semibold hover:underline" target="_blank" rel="noopener" href="https://www.aquaplanet.co.kr/jeju/">아쿠아플라넷 제주</a> — 단체 예약 및 교육 프로그램 문의</li>
+        <li class="text-subtle text-xs pt-1">두 기관 모두 <b>인터뷰·강연을 별도로 요청</b>해야 성사됩니다. 단순 관람 예약과 다르니, 출발 3~4주 전에 전화로 문의하세요.</li>
+      </ul>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-sm p-5">
+      <p class="font-extrabold text-sea">지도 · 사진</p>
+      <ul class="mt-2.5 space-y-2 text-sm leading-relaxed">
+        <li>· <a class="text-sea-dark font-semibold hover:underline" target="_blank" rel="noopener" href="https://macrostrat.org/map">Macrostrat 인터랙티브 지질도</a> — 지층을 클릭하면 시대·암상이 표시됩니다. <b>수업 시연에 최적</b></li>
+        <li>· <a class="text-sea-dark font-semibold hover:underline" target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/Category:Seongsan_Ilchulbong">위키미디어 공용 · 성산일출봉</a></li>
+        <li>· <a class="text-sea-dark font-semibold hover:underline" target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/Category:Jeju_Volcanic_Island_and_Lava_Tubes">위키미디어 공용 · 제주 화산섬과 용암동굴</a></li>
+        <li>· <a class="text-sea-dark font-semibold hover:underline" target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/Category:Manjanggul">위키미디어 공용 · 만장굴</a></li>
+        <li class="text-subtle text-xs pt-1">공용 저장소 사진은 대부분 CC 라이선스라 <b>출처와 라이선스를 표기하면</b> 수업 자료로 쓸 수 있습니다. 파일마다 조건이 다르니 개별 파일 페이지를 확인하세요.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 운영 체크리스트 ===================== -->
+<section id="ops" class="pt-14">
+  <h2 class="text-2xl font-extrabold">운영 체크리스트</h2>
+
+  <div class="mt-5 grid sm:grid-cols-2 gap-3.5">
+    <div class="bg-white rounded-2xl shadow-sm p-5">
+      <p class="font-extrabold text-sea">사전 신청 — 가장 중요</p>
+      <ul class="mt-2.5 space-y-2 text-sm text-slate-700 leading-relaxed">
+        <li>· <b>지질해설사 해설 또는 전문가 강연을 미리 신청</b>하세요. 신청하면 일반 개방되지 않는 구간까지 안내받을 수 있어, 같은 지점이라도 얻는 것이 크게 달라집니다.</li>
+        <li>· 국가기관·진로 관련 기관은 <b>전화로 견학 및 인터뷰를 별도 문의</b>해야 합니다. 홈페이지 단체 예약만으로는 인터뷰가 성사되지 않습니다.</li>
+        <li>· 신청 시점은 출발 <b>3~4주 전</b>이 안전합니다. 기관 담당자 배정과 내부 결재에 시간이 걸립니다.</li>
+      </ul>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-sm p-5">
+      <p class="font-extrabold text-sea">항공 · 이동</p>
+      <ul class="mt-2.5 space-y-2 text-sm text-slate-700 leading-relaxed">
+        <li>· 김포–제주 노선은 <b>지연이 잦습니다.</b> 1일차 오전 지연은 오후 일정 하나를 통째로 밀어냅니다.</li>
+        <li>· <b>1일차 마지막 지점은 취소해도 되는 곳</b>으로 배치하세요. 실내 시설(돌문화공원)을 앞에, 야외 지점을 뒤에 두면 흡수가 쉽습니다.</li>
+        <li>· 5일차 귀가편도 지연을 가정해 <b>공항 도착 시각을 넉넉히</b> 잡으세요.</li>
+        <li>· 서귀포 숙소 기준 동·서 이동이 각각 1시간 이상입니다. <b>하루에 동서를 오가지 않도록</b> 묶으세요.</li>
+      </ul>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-sm p-5">
+      <p class="font-extrabold text-sea">겨울 답사 특유의 변수</p>
+      <ul class="mt-2.5 space-y-2 text-sm text-slate-700 leading-relaxed">
+        <li>· <b>비양도 배편은 기상에 따라 결항</b>됩니다. 전날 저녁에 확인하고 대안을 준비하세요.</li>
+        <li>· 해안 노두(서귀포층·김녕·수월봉)는 <b>풍랑이 심하면 관찰 시간을 줄여야</b> 합니다.</li>
+        <li>· 조간대 관찰은 <b>간조 시각에 맞춰야</b> 합니다. 일정표를 짤 때 이 지점만은 시각이 고정 변수입니다.</li>
+        <li>· 해발 500m대(사려니숲)와 북쪽 해안(김녕)은 체감온도가 크게 낮습니다. <b>방한 장비 안내를 사전에</b> 문서로 배포하세요.</li>
+        <li>· 식당 <b>당일 휴업</b>이 종종 있습니다. 각 끼니마다 대안 한 곳을 미리 확인해 두면 현장에서 헤매지 않습니다.</li>
+      </ul>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-sm p-5">
+      <p class="font-extrabold text-sea">학습 운영 · 예산</p>
+      <ul class="mt-2.5 space-y-2 text-sm text-slate-700 leading-relaxed">
+        <li>· 학생별로 <b>담당 지점을 배정</b>하고 현장에서 직접 설명하게 하면 몰입도가 크게 올라갑니다. 이 페이지의 카드 단위로 나누면 편합니다.</li>
+        <li>· 현장 기록 양식을 <b>한 지점당 A5 한 장</b>(스케치·측정값·질문 3개)으로 통일하면 귀국 후 정리가 쉽습니다.</li>
+        <li>· 매일 저녁 <b>소감문 작성</b>을 루틴으로 두면 마지막 날 발표 자료가 저절로 쌓입니다.</li>
+        <li>· <b>식비 지원 단가가 현실과 맞지 않는 경우가 많습니다.</b> 사전에 지역 물가를 확인하고, 부족분에 대해 학교운영위원회 등에서 여유 예산 지원을 논의해 두세요.</li>
+        <li>· 화석·암석 <b>채집은 금지</b>입니다. 사진과 스케치만 가져오도록 출발 전에 명확히 안내하세요.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 현지 날씨 ===================== -->
+<section id="weather" class="pt-14">
+  <h2 class="text-2xl font-extrabold">현지 날씨</h2>
+  <p class="mt-2 text-sm text-subtle leading-relaxed">
+    <b class="text-ink">현재 계신 위치</b>의 실시간 날씨와 시간대별 예보입니다. 위치 권한을 허용하면 현장에서 바로 쓸 수 있어요.
+    겨울 답사라 기온보다 <b class="text-ink">바람과 강수</b>를 먼저 보세요.
+  </p>
+
+  <div class="mt-4 grid grid-cols-2 gap-3">
+    <div class="bg-night rounded-2xl px-4 py-3">
+      <p class="text-[11px] font-bold text-cyan-300">현지 시각 <span id="tzName" class="font-medium text-slate-400"></span></p>
+      <p id="clkWA" class="text-2xl font-extrabold text-white mt-0.5 tabular-nums">--:--:--</p>
+      <p id="dayWA" class="text-[11px] text-slate-400">—</p>
+    </div>
+    <div class="bg-slate-100 rounded-2xl px-4 py-3">
+      <p class="text-[11px] font-bold text-subtle">한국 시각</p>
+      <p id="clkKR" class="text-2xl font-extrabold text-ink mt-0.5 tabular-nums">--:--:--</p>
+      <p id="dayKR" class="text-[11px] text-subtle">—</p>
+    </div>
+  </div>
+
+  <div class="mt-4 flex flex-wrap gap-2 noprint" id="wxSites">
+    <button id="wxGeo" class="wxchip active px-3.5 py-1.5 rounded-full border border-sea text-xs font-bold bg-sea text-white">📍 내 위치</button>
+    <button class="wxchip px-3.5 py-1.5 rounded-full border border-slate-300 text-xs font-bold bg-white" data-lat="33.510" data-lon="126.522" data-n="제주시">제주시</button>
+    <button class="wxchip px-3.5 py-1.5 rounded-full border border-slate-300 text-xs font-bold bg-white" data-lat="33.253" data-lon="126.560" data-n="서귀포">서귀포</button>
+    <button class="wxchip px-3.5 py-1.5 rounded-full border border-slate-300 text-xs font-bold bg-white" data-lat="33.293" data-lon="126.170" data-n="수월봉">수월봉</button>
+    <button class="wxchip px-3.5 py-1.5 rounded-full border border-slate-300 text-xs font-bold bg-white" data-lat="33.458" data-lon="126.940" data-n="성산">성산</button>
+    <button class="wxchip px-3.5 py-1.5 rounded-full border border-slate-300 text-xs font-bold bg-white" data-lat="33.199" data-lon="126.288" data-n="송악산">송악산</button>
+  </div>
+
+  <div id="wxBox" class="mt-5 bg-white rounded-2xl shadow-sm p-5">
+    <p class="text-sm text-subtle">불러오는 중…</p>
+  </div>
+
+  <div class="mt-2.5 flex items-center gap-3 flex-wrap noprint">
+    <button id="wxReload" class="px-3.5 py-1.5 rounded-full bg-sea text-white text-xs font-bold hover:bg-sea-dark">지금 새로고침</button>
+    <span id="wxStamp" class="text-[11px] text-subtle">—</span>
+    <span class="text-[11px] text-subtle">· 5분마다 자동 갱신 · 위치는 날씨 조회에만 쓰이고 저장되지 않습니다</span>
+  </div>
+
+  <p class="mt-3 text-[11px] text-subtle leading-relaxed">
+    자료: <a href="https://open-meteo.com/" target="_blank" rel="noopener" class="underline">Open-Meteo</a> 무료 예보 API (CC BY 4.0).
+    해안 노두와 조간대 활동은 <b>바람과 파고</b>의 영향을 크게 받으니, 기상청 해상예보도 함께 확인하세요.
+  </p>
+</section>
+
+<footer class="pt-14 text-center">
+  <p class="text-xs text-subtle leading-relaxed">
+    제주 지질 답사 현장 가이드<br>
+    사진은 위키미디어 공용의 자유 이용 허락(CC) 자료이며, 사진 아래에 저작자와 라이선스를 표기했습니다.<br>
+    모든 모식도(SVG)는 교육용으로 직접 작도해 단순화한 것입니다.<br>
+    연대 값은 현재까지 보고된 연구 결과이며 자료에 따라 폭이 있습니다. 출발 전 공원 개방 상황과 기상을 확인하세요.
+  </p>
+</footer>
+
+</main>
+
+<div id="lb" role="dialog" aria-modal="true">
+  <img id="lbImg" alt="" />
+  <p id="lbCap" class="text-slate-300 text-sm mt-4 text-center max-w-lg"></p>
+  <button id="lbClose" class="mt-5 px-5 py-2 rounded-full bg-white/15 text-white text-sm font-bold">닫기</button>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---------- 카드 접기 ---------- */
+  document.querySelectorAll('.card > button').forEach(function(b){
+    b.addEventListener('click', function(){ b.parentElement.classList.toggle('open'); });
+  });
+
+  /* ---------- 난이도 토글 ---------- */
+  var lvB=document.getElementById('lvBasic'), lvD=document.getElementById('lvDeep');
+  function setLevel(deep){
+    document.body.classList.toggle('level-deep', deep);
+    lvD.className = 'px-3.5 py-1.5 rounded-full ' + (deep ? 'bg-white text-sea shadow-sm' : 'text-cyan-800/70');
+    lvB.className = 'px-3.5 py-1.5 rounded-full ' + (deep ? 'text-cyan-800/70' : 'bg-white text-sea shadow-sm');
+  }
+  lvB.addEventListener('click', function(){ setLevel(false); });
+  lvD.addEventListener('click', function(){ setLevel(true); });
+  if (/[?&]level=deep/.test(location.search)) setLevel(true);
+
+  /* ---------- 카테고리 필터 ---------- */
+  document.querySelectorAll('#filters .chip').forEach(function(c){
+    c.addEventListener('click', function(){
+      document.querySelectorAll('#filters .chip').forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      var f=c.getAttribute('data-f');
+      document.querySelectorAll('#cardList .card').forEach(function(card){
+        var cats=(card.getAttribute('data-cat')||'').split(/\s+/);
+        card.style.display = (f==='all' || cats.indexOf(f)>-1) ? '' : 'none';
+      });
+    });
+  });
+
+  /* ---------- 라이트박스 ---------- */
+  var lb=document.getElementById('lb'), lbImg=document.getElementById('lbImg'), lbCap=document.getElementById('lbCap');
+  document.addEventListener('click', function(e){
+    var t=e.target;
+    if (t.classList && t.classList.contains('ph')) {
+      lbImg.src = t.getAttribute('data-full') || t.src;
+      lbCap.textContent = t.getAttribute('alt') || '';
+      lb.classList.add('on');
+    }
+  });
+  function closeLB(){ lb.classList.remove('on'); lbImg.src=''; }
+  document.getElementById('lbClose').addEventListener('click', closeLB);
+  lb.addEventListener('click', function(e){ if(e.target===lb) closeLB(); });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeLB(); });
+
+  /* ---------- 일차별 일정 ---------- */
+  var LOG=[
+    {d:1,date:'1/13(화)',place:'김포 → 제주 → 돌문화공원 → 사려니숲길',items:[
+      '새벽 집결, 전철로 김포공항 이동',
+      '항공 지연 발생 → 오후 일정 하나(산굼부리)를 취소하고 동선 재조정',
+      '제주돌문화공원 — 돌박물관에서 제주 형성과정·용암 종류·지하수 개관, 전통 초가와 통시 관찰, 석부작 야외전시장, 설문대할망 전시관',
+      '사려니숲길 — 침엽수림과 활엽수림 비교, 삼나무 가지 배열 관찰, 천남성 확인',
+      '서귀포 숙소 체크인 · 안전교육 · 소감문 작성']},
+    {d:2,date:'1/14(수)',place:'한림공원 → 비양도 → 수월봉',items:[
+      '한림공원 — 열대식물원 탐사, 협재굴·쌍용굴에서 용암동굴과 석회 장식(위종유동) 관찰',
+      '한림항에서 비양도 승선',
+      '비양도 — 파호이호이 용암과 아아 용암 비교, 국내 최대 화산탄 관찰, 펄렁못 용암해안습지, 조간대 생물 탐구',
+      '수월봉 동쪽 해안 — 화쇄난류층 관찰, 연흔·사층리 등 퇴적구조 확인, 녹고의 눈물과 민물게',
+      '수월봉 북쪽 해안 — 탄낭구조 관찰, 일제 동굴진지의 역사·지질적 의미',
+      '해안 표류물(코코넛·해양쓰레기)로 해류 토론 · 석양 촬영 실습']},
+    {d:3,date:'1/15(목)',place:'국가태풍센터 → 감귤농장 → 서귀포층 → 천제연·주상절리',items:[
+      '국가태풍센터 견학 — 기관 역할 브리핑, 수치모델과 AI 활용 질의응답, 슈퍼컴퓨터, 예보실 견학, 근무 조건과 관련 학과 안내',
+      '감귤 체험 농장 — 품종과 수확 시기, 레드향·한라봉 수확 실습',
+      '서귀포층 패류 화석층 — 제주송곳고둥·가리비·산호·완족류 화석 관찰, 완족류와 이매패 구분, 퇴적구조로 지층 상하 판단',
+      '천제연폭포 — 전문가 초청 강의, 지하수면이 지표로 드러나는 지점 관찰',
+      '대포주상절리대 — 현무암의 특징과 냉각 수축 절리 강의']},
+    {d:4,date:'1/16(금)',place:'아쿠아플라넷 → 성산일출봉 → 김녕 해안',items:[
+      '아쿠아플라넷 제주 — 아쿠아리스트 인터뷰(직업 경로·필요 역량·업무환경), 5개 수조를 돌며 수중환경 설명, 이후 자유 관람',
+      '성산일출봉 — 남쪽 해안에서 외관과 분화구 관측, 3회에 걸친 분출의 지층 관찰, 육계사주 형성 과정, 태풍·풍랑 피해 설명',
+      '김녕 해안 — 하얀 패사 관찰, 파호이호이 용암의 투물러스와 밧줄구조 확인, 조간대 생물(말미잘·보말·소라게·군부·군소) 관찰',
+      '식사 중 생선 근육색과 산소 포화도, 이석 관찰로 생물 학습 연장']},
+    {d:5,date:'1/17(토)',place:'송악산 → 제주공항 → 귀가',items:[
+      '송악산 주차장 — 맨틀 포획암(감람암) 관찰',
+      '수성화산 분출 증거 찾기 — 부가화산력 생성과정 탐구',
+      '화쇄난류가 만든 퇴적구조(연흔·사층리) 확인',
+      '이중화산체 생성과정 확인 및 정상 탐사',
+      '제주공항 이동 → 김포 도착 후 마무리 소감 발표 → 해산']}
+  ];
+  var DAYLINKS = {
+    1:[{t:'제주 화산섬의 형성과정 (지질공원)',u:'https://www.jeju.go.kr/geopark/park/jejuintro/volcanic.htm'},
+       {t:'제주도세계지질공원 공식 누리집',u:'https://www.jeju.go.kr/geopark/index.htm'}],
+    2:[{t:'수월봉 화산쇄설층 (국가유산)',u:'https://digital.khs.go.kr/heri/heriDetail.do?ctptUid=13915006278902013516&ctptNo=1363905130000'},
+       {t:'용암동굴 생성물 용어 (비짓제주)',u:'https://m.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500182'},
+       {t:'비양도 연대 논쟁 원문 (안웅산 2016)',u:'https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002096999'}],
+    3:[{t:'기상청',u:'https://www.kma.go.kr/'},
+       {t:'제주 지질 지점 기재 (Mindat)',u:'https://www.mindat.org/loc-245624.html'}],
+    4:[{t:'성산일출봉 (한국민족문화대백과)',u:'https://encykorea.aks.ac.kr/Article/E0047331'},
+       {t:'거문오름 용암동굴계',u:'https://en.wikipedia.org/wiki/Geomunoreum_Lava_Tube_System'},
+       {t:'아쿠아플라넷 제주',u:'https://www.aquaplanet.co.kr/jeju/'}],
+    5:[{t:'오름 90개 분출 연대 측정 결과',u:'https://news.nate.com/view/20260318n18219'},
+       {t:'고문헌 속 최후기 화산활동 (안웅산 2016)',u:'https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002096999'}]
+  };
+  var logList=document.getElementById('logList');
+  function renderLog(day){
+    logList.innerHTML = LOG.filter(function(x){ return day==='all' || x.d===parseInt(day,10); }).map(function(x){
+      return '<article class="bg-white rounded-2xl shadow-sm p-5">'
+        + '<div class="flex items-baseline gap-2.5 flex-wrap">'
+        + '<span class="px-2.5 py-1 rounded-lg bg-night text-white text-xs font-extrabold">'+x.d+'일차</span>'
+        + '<span class="text-sm font-bold">'+x.date+'</span>'
+        + '<span class="text-xs text-subtle">'+x.place+'</span></div>'
+        + '<ul class="mt-3 space-y-1.5 text-sm text-slate-700 leading-relaxed">'
+        + x.items.map(function(i){ return '<li>· '+i+'</li>'; }).join('')
+        + '</ul>'
+        + ((DAYLINKS[x.d]||[]).length
+            ? '<div class="mt-3.5 pt-3 border-t border-slate-100"><p class="text-[11px] font-bold text-subtle mb-2">참고 링크</p><div class="flex flex-wrap gap-1.5">'
+              + DAYLINKS[x.d].map(function(l){
+                  return '<a href="'+l.u+'" target="_blank" rel="noopener" class="inline-block px-2.5 py-1 rounded-lg bg-cyan-50 text-sea-dark text-[11px] font-bold hover:bg-cyan-100">'+l.t+' \u2197</a>';
+                }).join('')
+              + '</div></div>'
+            : '')
+        + '</article>';
+    }).join('');
+  }
+  document.querySelectorAll('#dayFilters .daychip').forEach(function(c){
+    c.addEventListener('click', function(){
+      document.querySelectorAll('#dayFilters .daychip').forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      renderLog(c.getAttribute('data-d'));
+    });
+  });
+  renderLog('all');
+
+  /* ---------- 실시간 위치 날씨 (Geolocation + Open-Meteo) ---------- */
+  var wxBox = document.getElementById('wxBox');
+  var wxStamp = document.getElementById('wxStamp');
+  var WMO = {0:'맑음',1:'대체로 맑음',2:'구름 조금',3:'흐림',45:'안개',48:'착빙 안개',
+    51:'약한 이슬비',53:'이슬비',55:'짙은 이슬비',61:'약한 비',63:'비',65:'강한 비',
+    66:'언 비',67:'강한 언 비',71:'약한 눈',73:'눈',75:'강한 눈',77:'싸락눈',
+    80:'소나기',81:'소나기',82:'강한 소나기',85:'소낙눈',86:'강한 소낙눈',
+    95:'뇌우',96:'우박 뇌우',99:'강한 우박 뇌우'};
+
+  var wxState = null, lastFetch = null, tzOffset = null, tzLabel = '';
+
+  /* 실시간 시계 — 현지 시간대는 날씨 API가 알려준 UTC 오프셋을 사용 */
+  function pad(n){ return (n < 10 ? '0' : '') + n; }
+  function tick(){
+    var a = document.getElementById('clkWA'), b = document.getElementById('clkKR');
+    if (!a || !b) return;
+    var now = new Date();
+    var kOpt = {timeZone:'Asia/Seoul', hour:'2-digit', minute:'2-digit', second:'2-digit', hour12:false};
+    b.textContent = new Intl.DateTimeFormat('ko-KR', kOpt).format(now);
+    document.getElementById('dayKR').textContent =
+      new Intl.DateTimeFormat('ko-KR', {timeZone:'Asia/Seoul', month:'long', day:'numeric', weekday:'short'}).format(now);
+
+    if (tzOffset === null) { a.textContent = '--:--:--'; return; }
+    var loc = new Date(now.getTime() + tzOffset * 1000);
+    a.textContent = pad(loc.getUTCHours()) + ':' + pad(loc.getUTCMinutes()) + ':' + pad(loc.getUTCSeconds());
+    var W = ['일','월','화','수','목','금','토'];
+    document.getElementById('dayWA').textContent =
+      (loc.getUTCMonth()+1) + '월 ' + loc.getUTCDate() + '일 (' + W[loc.getUTCDay()] + ')';
+    var diff = Math.round((32400 - tzOffset) / 3600);
+    document.getElementById('tzName').textContent =
+      tzLabel + (diff === 0 ? ' · 한국과 같음' : (diff > 0 ? ' · 한국보다 ' + diff + '시간 느림' : ' · 한국보다 ' + (-diff) + '시간 빠름'));
+  }
+  tick(); setInterval(tick, 1000);
+
+  function cloudColor(c){
+    if (c <= 20) return '#0EA5E9';
+    if (c <= 50) return '#38BDF8';
+    if (c <= 80) return '#94A3B8';
+    return '#475569';
+  }
+  function hhmm(iso){ return iso.slice(11,16); }
+  function mmdd(iso){ return parseInt(iso.slice(5,7),10)+'/'+parseInt(iso.slice(8,10),10); }
+  function isNightHour(h){ return h >= 18 || h <= 5; }
+
+  function updateStamp(){
+    if (!lastFetch || !wxStamp) return;
+    var s = Math.round((Date.now() - lastFetch)/1000);
+    wxStamp.textContent = s < 60 ? ('방금 갱신 (' + s + '초 전)') : (Math.floor(s/60) + '분 전 갱신');
+  }
+
+  function showWeather(lat, lon, label, quiet){
+    wxState = {lat:lat, lon:lon, name:label};
+    if (!quiet) wxBox.innerHTML = '<p class="text-sm text-subtle">' + label + ' 날씨를 불러오는 중…</p>';
+    var url = 'https://api.open-meteo.com/v1/forecast'
+      + '?latitude=' + lat + '&longitude=' + lon
+      + '&current=temperature_2m,apparent_temperature,relative_humidity_2m,cloud_cover,wind_speed_10m,precipitation,weather_code,is_day'
+      + '&hourly=temperature_2m,cloud_cover,precipitation_probability,wind_speed_10m,relative_humidity_2m'
+      + '&daily=sunrise,sunset,temperature_2m_max,temperature_2m_min'
+      + '&timezone=auto&forecast_days=3';
+
+    fetch(url, {cache:'no-store'}).then(function(r){
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    }).then(function(d){
+      var H = d.hourly, C = d.current, D = d.daily;
+      tzOffset = d.utc_offset_seconds;
+      tzLabel = d.timezone_abbreviation || '';
+      tick();
+
+      var start = H.time.indexOf(C.time.slice(0,14) + '00');
+      if (start < 0) start = 0;
+      var nowIdx = start;
+      start = Math.max(0, start - 1);
+      var end = Math.min(start + 48, H.time.length);
+
+      var sunset = D.sunset[0], sunrise = D.sunrise[1] || D.sunrise[0];
+      var sum = 0, n = 0, worst = 0;
+      for (var k = 0; k < H.time.length; k++) {
+        if (H.time[k] >= sunset && H.time[k] <= sunrise) {
+          sum += H.cloud_cover[k]; n++;
+          if (H.cloud_cover[k] > worst) worst = H.cloud_cover[k];
+        }
+      }
+      var avg = n ? Math.round(sum / n) : null;
+      var grade, gcolor, gnote;
+      if (avg === null)   { grade='—';        gcolor='#94A3B8'; gnote='자료 없음'; }
+      else if (avg <= 20) { grade='매우 좋음'; gcolor='#059669'; gnote='야외 관찰에 좋은 조건입니다.'; }
+      else if (avg <= 45) { grade='좋음';      gcolor='#0EA5E9'; gnote='구름이 오가지만 야외 활동에 무리가 없습니다.'; }
+      else if (avg <= 70) { grade='보통';      gcolor='#D97706'; gnote='흐립니다. 해안 노두 관찰 시간을 짧게 잡으세요.'; }
+      else                { grade='나쁨';      gcolor='#DC2626'; gnote='실내 대체 일정(돌문화공원 등) 전환을 검토하세요.'; }
+
+      var range = Math.round(D.temperature_2m_max[0] - D.temperature_2m_min[0]);
+
+      var h = '';
+      h += '<div class="flex items-start justify-between gap-4 flex-wrap">';
+      h += '<div><p class="text-xs font-bold text-subtle flex items-center gap-1.5">'
+         + '<span class="inline-block w-2 h-2 rounded-full bg-emerald-500"></span>'
+         + label + ' · ' + (C.is_day ? '주간' : '야간') + '</p>'
+         + '<p class="text-3xl font-extrabold mt-1">' + Math.round(C.temperature_2m) + '°C'
+         + ' <span class="text-sm font-bold text-subtle">체감 ' + Math.round(C.apparent_temperature) + '°</span></p>'
+         + '<p class="text-sm text-subtle mt-0.5">' + (WMO[C.weather_code] || '—')
+         + ' · 구름 ' + C.cloud_cover + '% · 바람 ' + Math.round(C.wind_speed_10m) + 'km/h'
+         + ' · 습도 ' + C.relative_humidity_2m + '%'
+         + (C.precipitation > 0 ? ' · 강수 ' + C.precipitation + 'mm' : '') + '</p>'
+         + '<p class="text-[11px] text-subtle mt-1">' + hhmm(C.time) + ' 현지 기준 · ' + Number(lat).toFixed(3) + ', ' + Number(lon).toFixed(3) + '</p></div>';
+      h += '<div class="rounded-xl px-4 py-3" style="background:' + gcolor + '14">'
+         + '<p class="text-[11px] font-bold text-subtle">오늘 야외활동 조건</p>'
+         + '<p class="text-xl font-extrabold mt-0.5" style="color:' + gcolor + '">' + grade + '</p>'
+         + '<p class="text-[11px] text-slate-600 mt-1">야간 평균 운량 ' + (avg === null ? '—' : avg + '%')
+         + ' · 최대 ' + worst + '%</p></div>';
+      h += '</div>';
+
+      h += '<div class="mt-4 grid grid-cols-2 sm:grid-cols-4 gap-2 text-center">'
+         + '<div class="bg-slate-50 rounded-lg py-2"><p class="text-[10px] text-subtle font-bold">일출</p><p class="text-sm font-extrabold">' + hhmm(D.sunrise[0]) + '</p></div>'
+         + '<div class="bg-slate-50 rounded-lg py-2"><p class="text-[10px] text-subtle font-bold">일몰</p><p class="text-sm font-extrabold">' + hhmm(D.sunset[0]) + '</p></div>'
+         + '<div class="bg-slate-50 rounded-lg py-2"><p class="text-[10px] text-subtle font-bold">오늘 최고 / 최저</p><p class="text-sm font-extrabold">' + Math.round(D.temperature_2m_max[0]) + ' / ' + Math.round(D.temperature_2m_min[0]) + '°C</p></div>'
+         + '<div class="bg-slate-50 rounded-lg py-2"><p class="text-[10px] text-subtle font-bold">일교차</p><p class="text-sm font-extrabold">' + range + '°C</p></div>'
+         + '</div>';
+      if (range >= 12) {
+        h += '<p class="mt-2 text-xs font-bold text-sea-dark">일교차가 ' + range + '°C입니다 — 학생 방한 안내를 다시 확인하세요.</p>';
+      }
+
+      h += '<p class="mt-4 text-xs font-bold text-subtle">시간대별 (48시간) · 진한 칸이 밤 · 주황 테두리가 현재</p>';
+      h += '<div id="wxStrip" class="mt-2 overflow-x-auto pb-1"><div class="flex gap-1.5" style="min-width:max-content">';
+      for (var i = start; i < end; i++) {
+        var t = H.time[i], hr = parseInt(t.slice(11,13), 10);
+        var night = isNightHour(hr), isNow = (i === nowIdx);
+        var cc = H.cloud_cover[i], pp = H.precipitation_probability[i];
+        h += '<div ' + (isNow ? 'id="wxNow" ' : '') + 'class="rounded-lg px-2 py-2 text-center" style="width:56px;background:'
+          + (night ? '#0B1220' : '#F1F5F9') + (isNow ? ';box-shadow:0 0 0 2px #EA580C' : '') + '">'
+          + '<p class="text-[9px] font-bold" style="color:' + (night ? '#94A3B8' : '#64748B') + '">' + (isNow ? '지금' : (hr === 0 ? mmdd(t) : '')) + '</p>'
+          + '<p class="text-[11px] font-extrabold" style="color:' + (night ? '#E2E8F0' : '#1F2937') + '">' + hhmm(t) + '</p>'
+          + '<p class="text-[13px] font-extrabold mt-1" style="color:' + (night ? '#FDBA74' : '#C2410C') + '">' + Math.round(H.temperature_2m[i]) + '°</p>'
+          + '<div class="mt-1.5 mx-auto rounded-full" style="width:26px;height:6px;background:' + cloudColor(cc) + '"></div>'
+          + '<p class="text-[9px] mt-0.5" style="color:' + (night ? '#94A3B8' : '#64748B') + '">☁' + cc + '%</p>'
+          + '<p class="text-[9px]" style="color:' + (pp >= 30 ? '#3B82F6' : (night ? '#475569' : '#94A3B8')) + '">☂' + pp + '%</p>'
+          + '</div>';
+      }
+      h += '</div></div>';
+      h += '<p class="mt-3 text-[11px] text-slate-600 leading-relaxed"><b>' + gnote + '</b> '
+         + '막대 색이 파랄수록 구름이 적습니다(하늘색 20% 이하 · 회색 80% 이상).</p>';
+
+      wxBox.innerHTML = h;
+      var strip = document.getElementById('wxStrip'), nowEl = document.getElementById('wxNow');
+      if (strip && nowEl) strip.scrollLeft = Math.max(0, nowEl.offsetLeft - 8);
+
+      lastFetch = Date.now();
+      updateStamp();
+    }).catch(function(err){
+      if (!quiet) {
+        wxBox.innerHTML = '<p class="text-sm text-slate-600 leading-relaxed">'
+          + '날씨 정보를 불러오지 못했습니다. 인터넷 연결을 확인해 주세요. 신호가 잡히는 곳에서 새로고침하면 다시 나옵니다.<br>'
+          + '<span class="text-xs text-subtle">(' + err.message + ')</span></p>';
+      }
+      if (wxStamp) wxStamp.textContent = '갱신 실패';
+    });
+  }
+
+  /* 좌표 → 지역명 (역지오코딩, 실패해도 날씨는 정상 동작) */
+  function locateAndShow(quiet){
+    if (!navigator.geolocation) {
+      showWeather(33.253, 126.560, '서귀포 (기본 지점 · 이 브라우저는 위치를 지원하지 않습니다)', quiet);
+      return;
+    }
+    if (!quiet) wxBox.innerHTML = '<p class="text-sm text-subtle">현재 위치를 확인하는 중… (위치 권한을 허용해 주세요)</p>';
+    navigator.geolocation.getCurrentPosition(function(pos){
+      var lat = pos.coords.latitude, lon = pos.coords.longitude;
+      fetch('https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=' + lat + '&longitude=' + lon + '&localityLanguage=ko')
+        .then(function(r){ return r.json(); })
+        .then(function(g){
+          var parts = [g.locality, g.principalSubdivision, g.countryName].filter(function(v){ return v; });
+          showWeather(lat, lon, '📍 ' + (parts.length ? parts.join(', ') : '현재 위치'), quiet);
+        })
+        .catch(function(){ showWeather(lat, lon, '📍 현재 위치', quiet); });
+    }, function(){
+      showWeather(33.253, 126.560, '서귀포 (기본 지점 · 위치 권한을 허용하면 현위치로 바뀝니다)', quiet);
+    }, { enableHighAccuracy:true, timeout:10000, maximumAge:300000 });
+  }
+
+  var wxChips = document.querySelectorAll('#wxSites .wxchip');
+  var geoBtn = document.getElementById('wxGeo');
+  function activate(el){
+    wxChips.forEach(function(x){
+      x.classList.remove('active');
+      x.className = x.className.replace(/\bbg-ochre\b|\btext-white\b|\bborder-ochre\b/g, '').replace(/\s+/g,' ').trim();
+      if (x !== geoBtn && x.className.indexOf('bg-white') < 0) x.className += ' bg-white';
+    });
+    el.classList.add('active');
+  }
+  wxChips.forEach(function(c){
+    if (c === geoBtn) return;
+    c.addEventListener('click', function(){
+      activate(c);
+      showWeather(c.getAttribute('data-lat'), c.getAttribute('data-lon'), c.getAttribute('data-n'), false);
+    });
+  });
+  if (geoBtn) geoBtn.addEventListener('click', function(){ activate(geoBtn); locateAndShow(false); });
+
+  var reBtn = document.getElementById('wxReload');
+  if (reBtn) reBtn.addEventListener('click', function(){
+    if (geoBtn && geoBtn.classList.contains('active')) locateAndShow(false);
+    else if (wxState) showWeather(wxState.lat, wxState.lon, wxState.name, false);
+  });
+
+  locateAndShow(false);
+  setInterval(function(){
+    if (geoBtn && geoBtn.classList.contains('active')) locateAndShow(true);
+    else if (wxState) showWeather(wxState.lat, wxState.lon, wxState.name, true);
+  }, 300000);
+  setInterval(updateStamp, 10000);
+  document.addEventListener('visibilitychange', function(){
+    if (!document.hidden && lastFetch && Date.now() - lastFetch > 300000) {
+      if (geoBtn && geoBtn.classList.contains('active')) locateAndShow(true);
+      else if (wxState) showWeather(wxState.lat, wxState.lon, wxState.name, true);
+    }
+  });
+})();
+</script>
+</body>
+</html>
